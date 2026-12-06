@@ -343,8 +343,8 @@ title: "Committees"
 
 # Committees
 
-<img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 committee and speakers at National Taiwan University" class="w-100 rounded mb-2" style="height:auto;" />
-<p class="text-muted mb-4"><em>SQAI 2026 committee and speakers at National Taiwan University</em></p>
+<img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 committee and speakers at National Taiwan University" class="rounded mb-2" style="display:block; width:100%; max-width:560px; height:auto; margin:0 auto;" />
+<p class="text-muted mb-4" style="text-align:center; font-size:0.9em;"><em>SQAI 2026 committee and speakers at National Taiwan University</em></p>
 
 <div style="background: rgba(251, 191, 36, 0.1); border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 8px; padding: 12px 18px; margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 10px;">
   <span style="font-size: 1.1rem; flex-shrink: 0;">⚠️</span>
