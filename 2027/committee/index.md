@@ -397,6 +397,7 @@ title: "Committees"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
         <div class="member-title">Publications Chair</div>
+        <div class="member-affiliation">PhD Candidate, Chung Yuan Christian University (CYCU)</div>
       </div>
     </div>
     <div class="member-card">
@@ -404,6 +405,7 @@ title: "Committees"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan?</a></h3>
         <div class="member-title">Student Program Chair</div>
+        <div class="member-affiliation">Singapore Quantum Youth Collective (SQYC) Founder</div>
       </div>
     </div>
     <div class="member-card">
@@ -411,6 +413,7 @@ title: "Committees"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
         <div class="member-title">Startups Chair</div>
+        <div class="member-affiliation">Aipha AI Founder</div>
       </div>
     </div>
     <div class="member-card">
@@ -418,6 +421,7 @@ title: "Committees"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati?</a></h3>
         <div class="member-title">Sponsorship Chair</div>
+        <div class="member-affiliation">CuraQ Health CEO</div>
       </div>
     </div>
     <div class="member-card">
@@ -432,6 +436,7 @@ title: "Committees"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan?</a></h3>
         <div class="member-title">Social Media Chair</div>
+        <div class="member-affiliation">NTUQC PR Chair</div>
       </div>
     </div>
     <div class="member-card">

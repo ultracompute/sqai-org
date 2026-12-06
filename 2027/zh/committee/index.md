@@ -341,6 +341,7 @@ title: "委員會"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
         <div class="member-title">出版主席</div>
+        <div class="member-affiliation">中原大學（CYCU）博士候選人</div>
       </div>
     </div>
     <div class="member-card">
@@ -348,6 +349,7 @@ title: "委員會"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan?</a></h3>
         <div class="member-title">學生議程主席</div>
+        <div class="member-affiliation">新加坡量子青年聯盟（SQYC）創辦人</div>
       </div>
     </div>
     <div class="member-card">
@@ -355,6 +357,7 @@ title: "委員會"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
         <div class="member-title">新創主席</div>
+        <div class="member-affiliation">Aipha AI 創辦人</div>
       </div>
     </div>
     <div class="member-card">
@@ -362,6 +365,7 @@ title: "委員會"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati?</a></h3>
         <div class="member-title">贊助主席</div>
+        <div class="member-affiliation">CuraQ Health 執行長</div>
       </div>
     </div>
     <div class="member-card">
@@ -376,6 +380,7 @@ title: "委員會"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan?</a></h3>
         <div class="member-title">社群媒體主席</div>
+        <div class="member-affiliation">NTUQC 公關長</div>
       </div>
     </div>
     <div class="member-card">
