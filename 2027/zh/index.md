@@ -77,4 +77,11 @@ SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。�
   <p class="mb-0"><a href="https://icunit.com" target="_blank" rel="noopener">ICUnit（ICU）</a>是 ULTRACOMPUTE 的姊妹機構，致力於推動 qubit 作為標準量測單位，以及腦機介面（BCI）軟硬體研究。</p>
 </div>
 
+<div class="org-row mb-4">
+  <a href="https://ntuqc.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo.png" alt="臺大量子應用社" style="height: 60px; width: auto;" /></a>
+  <div class="mb-0">
+    <p class="mb-0"><a href="https://ntuqc.com" target="_blank" rel="noopener">臺大量子應用社</a>（NTU Quantum Club）是國立臺灣大學的學生社團，致力於推廣量子科學與技術在台大校園的普及化，讓學生了解量子物理、量子計算等前沿領域。NTUQC 打造跨領域、跨世代的學習與交流平台，讓學生得以結識志同道合的夥伴、業界先驅、教授與研究者，共同邁向量子時代。</p>
+  </div>
+</div>
+
 </div>

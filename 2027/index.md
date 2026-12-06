@@ -76,6 +76,13 @@ SQAI was founded in 2021 as the world's first academic conference dedicated to q
   <p class="mb-0"><a href="https://icunit.com" target="_blank" rel="noopener">ICUnit (ICU)</a> is a sister company of ULTRACOMPUTE advancing the qubit as a standard measurement unit and BCI hardware/software research.</p>
 </div>
 
+<div class="org-row mb-4">
+  <a href="https://ntuqc.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo.png" alt="NTU Quantum Club" style="height: 60px; width: auto;" /></a>
+  <div class="mb-0">
+    <p class="mb-0">The <a href="https://ntuqc.com" target="_blank" rel="noopener">NTU Quantum Club</a> (臺大量子應用社) is a student organization at National Taiwan University dedicated to promoting quantum science and technology on campus. NTUQC fosters an interdisciplinary, cross-generational platform connecting students with industry leaders, professors, and researchers to advance together into the quantum era.</p>
+  </div>
+</div>
+
 </div>
 
 ---
