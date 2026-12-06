@@ -382,7 +382,6 @@ title: "Committees"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">Austin Hua</a></h3>
         <div class="member-title">General Chair &amp; Webmaster</div>
         <div class="member-affiliation">SQAI Founder</div>
-        <div class="member-contact">r11922203@csie.ntu.edu.tw</div>
       </div>
     </div>
     <div class="member-card">
@@ -391,7 +390,6 @@ title: "Committees"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/mark-chen-next/" target="_blank">Mark Chen</a></h3>
         <div class="member-title">Program Chair</div>
         <div class="member-affiliation">Mindify AI Founder</div>
-        <div class="member-contact">mark.chen.sstm@gmail.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -449,7 +447,6 @@ title: "Committees"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/%E6%AC%A3%E5%AE%87-%E5%8A%89-a4a09a353/" target="_blank">Mattis Liu</a></h3>
         <div class="member-title">Logistics Co-Chair (TW)</div>
         <div class="member-affiliation">Bonafide Strategies COO</div>
-        <div class="member-contact">bonafidetaiwan@gmail.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -458,7 +455,6 @@ title: "Committees"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/bernadette-harding-7498a944a/" target="_blank">Bernie Harding</a></h3>
         <div class="member-title">Logistics Co-Chair (US)</div>
         <div class="member-affiliation">Startup Founder</div>
-        <div class="member-contact">info@sqai.org</div>
       </div>
     </div>
     <div class="member-card">
@@ -467,7 +463,6 @@ title: "Committees"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">Farley Warner?</a></h3>
         <div class="member-title">Finance Chair</div>
         <div class="member-affiliation">Government Contractor</div>
-        <div class="member-contact">cw_netguru@yahoo.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -689,7 +684,6 @@ title: "Committees"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/shih-wei-liao-282b2a/" target="_blank">Shih-Wei Liao</a></h3>
         <div class="member-title">SC Member</div>
         <div class="member-affiliation">NTU CS Professor</div>
-        <div class="member-contact">liao@csie.ntu.edu.tw</div>
       </div>
     </div>
     <div class="member-card">

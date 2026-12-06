@@ -326,7 +326,6 @@ title: "委員會"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">華士頓</a></h3>
         <div class="member-title">總主席暨網站管理員</div>
         <div class="member-affiliation">SQAI 創辦人</div>
-        <div class="member-contact">r11922203@csie.ntu.edu.tw</div>
       </div>
     </div>
     <div class="member-card">
@@ -335,7 +334,6 @@ title: "委員會"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/mark-chen-next/" target="_blank">陳皓圓</a></h3>
         <div class="member-title">議程主席</div>
         <div class="member-affiliation">Mindify AI 創辦人</div>
-        <div class="member-contact">mark.chen.sstm@gmail.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -393,7 +391,6 @@ title: "委員會"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/%E6%AC%A3%E5%AE%87-%E5%8A%89-a4a09a353/" target="_blank">劉欣宇</a></h3>
         <div class="member-title">後勤共同主席（台灣）</div>
         <div class="member-affiliation">Bonafide Strategies 營運長</div>
-        <div class="member-contact">bonafidetaiwan@gmail.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -402,7 +399,6 @@ title: "委員會"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/bernadette-harding-7498a944a/" target="_blank">華伯尼</a></h3>
         <div class="member-title">後勤共同主席（美國）</div>
         <div class="member-affiliation">新創公司創辦人</div>
-        <div class="member-contact">info@sqai.org</div>
       </div>
     </div>
     <div class="member-card">
@@ -411,7 +407,6 @@ title: "委員會"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">法利華納?</a></h3>
         <div class="member-title">財務主席</div>
         <div class="member-affiliation">政府承包商</div>
-        <div class="member-contact">cw_netguru@yahoo.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -633,7 +628,6 @@ title: "委員會"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/shih-wei-liao-282b2a/" target="_blank">廖世偉</a></h3>
         <div class="member-title">指導委員</div>
         <div class="member-affiliation">臺大資工系教授</div>
-        <div class="member-contact">liao@csie.ntu.edu.tw</div>
       </div>
     </div>
     <div class="member-card">
