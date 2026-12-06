@@ -55,6 +55,11 @@ SQAI 2027 is structured around three audiences that quantum AI needs to bring to
 
 SQAI was founded in 2021 as the world's first academic conference dedicated to quantum AI. Our aim is to keep growing this summit into a lasting international institution — one we intend to keep hosting well into the 2030s and beyond.
 
+<figure style="margin: 1.5rem 0 0.5rem;">
+  <img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 committee and speakers at National Taiwan University" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
+  <figcaption style="color:#94a3b8; font-size:0.9rem; text-align:center; margin-top:0.5rem;"><em>SQAI 2026 committee and speakers at National Taiwan University</em></figcaption>
+</figure>
+
 ---
 
 ## Hosted by

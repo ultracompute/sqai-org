@@ -56,6 +56,11 @@ SQAI 2027 圍繞量子 AI 領域需要連結的三個群體而規劃：
 
 SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。我們的目標是將這個峰會發展為持久的國際機構——我們計劃將此峰會持續舉辦至 2030 年代及以後。
 
+<figure style="margin: 1.5rem 0 0.5rem;">
+  <img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 委員會成員與講者，攝於國立臺灣大學" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
+  <figcaption style="color:#94a3b8; font-size:0.9rem; text-align:center; margin-top:0.5rem;"><em>SQAI 2026 委員會成員與講者，攝於國立臺灣大學</em></figcaption>
+</figure>
+
 ---
 
 ## 主辦單位
