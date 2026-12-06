@@ -343,10 +343,8 @@ title: "Committees"
 
 # Committees
 
-<!-- Optional group photo: add the image to 2027/assets/images/ and uncomment.
-<img src="{{ site.baseurl }}/assets/images/sqai2027committee.jpg" alt="SQAI 2027 Committee" class="w-100 rounded mb-2" style="height:auto;" />
-<p class="text-muted mb-4"><em>Caption</em></p>
--->
+<img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 committee and speakers at National Taiwan University" class="w-100 rounded mb-2" style="height:auto;" />
+<p class="text-muted mb-4"><em>SQAI 2026 committee and speakers at National Taiwan University</em></p>
 
 <div style="background: rgba(251, 191, 36, 0.1); border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 8px; padding: 12px 18px; margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 10px;">
   <span style="font-size: 1.1rem; flex-shrink: 0;">⚠️</span>
@@ -381,21 +379,97 @@ title: "Committees"
   -->
   <div class="committee-members">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">General Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">Austin Hua</a></h3>
+        <div class="member-title">General Chair &amp; Webmaster</div>
+        <div class="member-affiliation">SQAI Founder</div>
+        <div class="member-contact">r11922203@csie.ntu.edu.tw</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/mark.png')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/mark-chen-next/" target="_blank">Mark Chen</a></h3>
+        <div class="member-title">Program Chair</div>
+        <div class="member-affiliation">Mindify AI Founder</div>
+        <div class="member-contact">mark.chen.sstm@gmail.com</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
+        <div class="member-title">Publications Chair</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/leina.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan</a></h3>
+        <div class="member-title">Student Program Chair</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/albert.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
+        <div class="member-title">Startups Chair</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
+        <div class="member-title">Sponsorship Chair</div>
       </div>
     </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">General Co-Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
+        <h3 class="member-name">Rachel Jones</h3>
+        <div class="member-title">Publicity Chair</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/haocheng.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan</a></h3>
+        <div class="member-title">Social Media Chair</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.instagram.com/millennialmediatw/" target="_blank">Millennial Media</a></h3>
+        <div class="member-title">Multimedia Chair</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/mattis.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/%E6%AC%A3%E5%AE%87-%E5%8A%89-a4a09a353/" target="_blank">Mattis Liu</a></h3>
+        <div class="member-title">Logistics Co-Chair (TW)</div>
+        <div class="member-affiliation">Bonafide Strategies COO</div>
+        <div class="member-contact">bonafidetaiwan@gmail.com</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/bernadette.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/bernadette-harding-7498a944a/" target="_blank">Bernie Harding</a></h3>
+        <div class="member-title">Logistics Co-Chair (US)</div>
+        <div class="member-affiliation">Startup Founder</div>
+        <div class="member-contact">info@sqai.org</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">Farley Warner</a></h3>
+        <div class="member-title">Finance Chair</div>
+        <div class="member-affiliation">Government Contractor</div>
+        <div class="member-contact">cw_netguru@yahoo.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -411,79 +485,7 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
         <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Publications Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Publicity Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Finance Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Logistics Chair (US)</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Logistics Chair (TW)</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Poster &amp; Demos Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Sponsorship Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Collaborator</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Collaborator</div>
+        <div class="member-title">Volunteer Chair</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
@@ -498,32 +500,48 @@ title: "Committees"
         <p>Provides overall leadership, sets the vision, coordinates all committees, and serves as the primary representative of SQAI to the broader community.</p>
       </div>
       <div class="role-item">
-        <h4>General Co-Chair</h4>
-        <p>Assists the General Chair in overseeing the conference, with a focus on specific areas such as logistics, sponsorship, or programming.</p>
+        <h4>Program Chair</h4>
+        <p>Designs the overall summit program, coordinating sessions, speakers, and the schedule across all tracks.</p>
       </div>
       <div class="role-item">
         <h4>Publications Chair</h4>
         <p>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</p>
       </div>
       <div class="role-item">
-        <h4>Publicity Chair</h4>
-        <p>Promotes the conference through social media, press releases, and outreach to academic and industry partners.</p>
+        <h4>Student Program Chair</h4>
+        <p>Leads student-focused programming and engagement, including student sessions, volunteers, and outreach to universities.</p>
       </div>
       <div class="role-item">
-        <h4>Finance Chair</h4>
-        <p>Oversees the conference budget, financial planning, and expense management, including securing sponsorships.</p>
-      </div>
-      <div class="role-item">
-        <h4>Logistics Chair</h4>
-        <p>Coordinates all operational aspects including venue arrangements, audiovisual setup, and on-site management.</p>
-      </div>
-      <div class="role-item">
-        <h4>Poster &amp; Demos Chair</h4>
-        <p>Organizes interactive sessions showcasing cutting-edge research and technology demonstrations.</p>
+        <h4>Startups Chair</h4>
+        <p>Connects quantum and AI startups with the summit through showcases, pitches, and networking with investors and industry.</p>
       </div>
       <div class="role-item">
         <h4>Sponsorship Chair</h4>
         <p>Develops strategies to secure financial support, creates sponsorship packages, and builds relationships with potential sponsors.</p>
+      </div>
+      <div class="role-item">
+        <h4>Publicity Chair</h4>
+        <p>Promotes the conference through press releases and outreach to academic and industry partners.</p>
+      </div>
+      <div class="role-item">
+        <h4>Social Media Chair</h4>
+        <p>Runs the summit's social media presence, sharing announcements, highlights, and live coverage.</p>
+      </div>
+      <div class="role-item">
+        <h4>Multimedia Chair</h4>
+        <p>Handles photography, video, and visual content before, during, and after the event.</p>
+      </div>
+      <div class="role-item">
+        <h4>Logistics Co-Chairs</h4>
+        <p>Coordinate all operational aspects including venue arrangements, audiovisual setup, and on-site management in Taiwan and the US.</p>
+      </div>
+      <div class="role-item">
+        <h4>Finance Chair</h4>
+        <p>Oversees the conference budget, financial planning, and expense management.</p>
+      </div>
+      <div class="role-item">
+        <h4>Volunteer Chair</h4>
+        <p>Recruits, trains, and coordinates the volunteer team that keeps the event running smoothly.</p>
       </div>
     </div>
   </div>
@@ -668,21 +686,12 @@ title: "Committees"
   -->
   <div class="committee-members">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/shih-wei-liao.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">SC Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/shih-wei-liao-282b2a/" target="_blank">Shih-Wei Liao</a></h3>
         <div class="member-title">SC Member</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
+        <div class="member-affiliation">NTU CS Professor</div>
+        <div class="member-contact">liao@csie.ntu.edu.tw</div>
       </div>
     </div>
     <div class="member-card">
@@ -751,24 +760,24 @@ title: "Committees"
       <h3>Open Positions</h3>
       <div class="open-positions">
         <div class="position-item">
+          <span class="position-team">OC</span>
+          <span class="position-role">TPC Chair</span>
+        </div>
+        <div class="position-item">
+          <span class="position-team">OC</span>
+          <span class="position-role">Volunteer Chair</span>
+        </div>
+        <div class="position-item">
           <span class="position-team">TPC</span>
           <span class="position-role">Area Chairs (Multiple Areas)</span>
         </div>
         <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">General Co-Chair</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">Poster &amp; Demos Chair</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">Sponsorship Chair</span>
-        </div>
-        <div class="position-item">
           <span class="position-team">SC</span>
           <span class="position-role">Steering Committee Members</span>
+        </div>
+        <div class="position-item">
+          <span class="position-team">AB</span>
+          <span class="position-role">Advisory Board Members</span>
         </div>
       </div>
     </div>

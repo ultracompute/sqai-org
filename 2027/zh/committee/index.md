@@ -287,10 +287,8 @@ title: "委員會"
 
 # 委員會
 
-<!-- Optional group photo: add the image to 2027/assets/images/ and uncomment.
-<img src="{{ site.baseurl }}/assets/images/sqai2027committee.jpg" alt="SQAI 2027 Committee" class="w-100 rounded mb-2" style="height:auto;" />
-<p class="text-muted mb-4"><em>Caption</em></p>
--->
+<img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 委員會成員與講者，攝於國立臺灣大學" class="w-100 rounded mb-2" style="height:auto;" />
+<p class="text-muted mb-4"><em>SQAI 2026 委員會成員與講者，攝於國立臺灣大學</em></p>
 
 <div style="background: rgba(251, 191, 36, 0.1); border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 8px; padding: 12px 18px; margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 10px;">
   <span style="font-size: 1.1rem; flex-shrink: 0;">⚠️</span>
@@ -325,21 +323,97 @@ title: "委員會"
   -->
   <div class="committee-members">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">總主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">華士頓</a></h3>
+        <div class="member-title">總主席暨網站管理員</div>
+        <div class="member-affiliation">SQAI 創辦人</div>
+        <div class="member-contact">r11922203@csie.ntu.edu.tw</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/mark.png')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/mark-chen-next/" target="_blank">陳皓圓</a></h3>
+        <div class="member-title">議程主席</div>
+        <div class="member-affiliation">Mindify AI 創辦人</div>
+        <div class="member-contact">mark.chen.sstm@gmail.com</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
+        <div class="member-title">出版主席</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/leina.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan</a></h3>
+        <div class="member-title">學生議程主席</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/albert.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
+        <div class="member-title">新創主席</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
+        <div class="member-title">贊助主席</div>
       </div>
     </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">副總主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
+        <h3 class="member-name">Rachel Jones</h3>
+        <div class="member-title">宣傳主席</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/haocheng.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan</a></h3>
+        <div class="member-title">社群媒體主席</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.instagram.com/millennialmediatw/" target="_blank">Millennial Media</a></h3>
+        <div class="member-title">多媒體主席</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/mattis.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/%E6%AC%A3%E5%AE%87-%E5%8A%89-a4a09a353/" target="_blank">劉欣宇</a></h3>
+        <div class="member-title">後勤共同主席（台灣）</div>
+        <div class="member-affiliation">Bonafide Strategies 營運長</div>
+        <div class="member-contact">bonafidetaiwan@gmail.com</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/bernadette.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/bernadette-harding-7498a944a/" target="_blank">華伯尼</a></h3>
+        <div class="member-title">後勤共同主席（美國）</div>
+        <div class="member-affiliation">新創公司創辦人</div>
+        <div class="member-contact">info@sqai.org</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">法利華納</a></h3>
+        <div class="member-title">財務主席</div>
+        <div class="member-affiliation">政府承包商</div>
+        <div class="member-contact">cw_netguru@yahoo.com</div>
       </div>
     </div>
     <div class="member-card">
@@ -355,79 +429,7 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
         <h3 class="member-name">待公布</h3>
-        <div class="member-title">出版主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">宣傳主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">財務主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">後勤主席（美國）</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">後勤主席（台灣）</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">海報暨展示主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">贊助主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">協辦人</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">協辦人</div>
+        <div class="member-title">志工主席</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
@@ -442,32 +444,48 @@ title: "委員會"
         <p>提供整體領導，設定大會願景，協調所有委員會，並擔任 SQAI 對外的主要代表。</p>
       </div>
       <div class="role-item">
-        <h4>副總主席</h4>
-        <p>協助總主席監督大會運作，專注於後勤、贊助或議程等特定領域。</p>
+        <h4>議程主席</h4>
+        <p>規劃大會整體議程，統籌各軌的場次、講者與時程安排。</p>
       </div>
       <div class="role-item">
         <h4>出版主席</h4>
         <p>監督大會論文集及錄取論文的準備、排版與發布事宜。</p>
       </div>
       <div class="role-item">
-        <h4>宣傳主席</h4>
-        <p>透過社群媒體、新聞稿及學術與業界夥伴的推廣活動宣傳大會。</p>
+        <h4>學生議程主席</h4>
+        <p>主導以學生為主的議程與參與活動，包括學生場次、志工招募及各大學推廣。</p>
       </div>
       <div class="role-item">
-        <h4>財務主席</h4>
-        <p>監管大會預算、財務規劃及費用管理，包括爭取贊助。</p>
-      </div>
-      <div class="role-item">
-        <h4>後勤主席</h4>
-        <p>協調所有運營事務，包括場地安排、視聽設備及現場管理。</p>
-      </div>
-      <div class="role-item">
-        <h4>海報暨展示主席</h4>
-        <p>籌辦展示前沿研究與技術展示的互動式環節。</p>
+        <h4>新創主席</h4>
+        <p>透過展示、提案及與投資人和業界的交流，連結量子與 AI 新創團隊。</p>
       </div>
       <div class="role-item">
         <h4>贊助主席</h4>
         <p>制定並執行爭取財務支持的策略，建立贊助套餐並維繫潛在贊助商關係。</p>
+      </div>
+      <div class="role-item">
+        <h4>宣傳主席</h4>
+        <p>透過新聞稿及學術與業界夥伴的推廣活動宣傳大會。</p>
+      </div>
+      <div class="role-item">
+        <h4>社群媒體主席</h4>
+        <p>經營大會社群媒體，發布公告、精彩回顧與即時報導。</p>
+      </div>
+      <div class="role-item">
+        <h4>多媒體主席</h4>
+        <p>負責活動前、中、後的攝影、影像及視覺內容。</p>
+      </div>
+      <div class="role-item">
+        <h4>後勤共同主席</h4>
+        <p>協調台灣與美國兩地的所有運營事務，包括場地安排、視聽設備及現場管理。</p>
+      </div>
+      <div class="role-item">
+        <h4>財務主席</h4>
+        <p>監管大會預算、財務規劃及費用管理。</p>
+      </div>
+      <div class="role-item">
+        <h4>志工主席</h4>
+        <p>招募、培訓並協調志工團隊，確保活動順利進行。</p>
       </div>
     </div>
   </div>
@@ -612,21 +630,12 @@ title: "委員會"
   -->
   <div class="committee-members">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/shih-wei-liao.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">指導委員會主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/shih-wei-liao-282b2a/" target="_blank">廖世偉</a></h3>
         <div class="member-title">指導委員</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
+        <div class="member-affiliation">臺大資工系教授</div>
+        <div class="member-contact">liao@csie.ntu.edu.tw</div>
       </div>
     </div>
     <div class="member-card">
@@ -695,24 +704,24 @@ title: "委員會"
       <h3>開放職位</h3>
       <div class="open-positions">
         <div class="position-item">
+          <span class="position-team">OC</span>
+          <span class="position-role">技術議程主席</span>
+        </div>
+        <div class="position-item">
+          <span class="position-team">OC</span>
+          <span class="position-role">志工主席</span>
+        </div>
+        <div class="position-item">
           <span class="position-team">TPC</span>
           <span class="position-role">多個領域主席</span>
         </div>
         <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">副總主席</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">海報暨展示主席</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">贊助主席</span>
-        </div>
-        <div class="position-item">
           <span class="position-team">SC</span>
           <span class="position-role">指導委員</span>
+        </div>
+        <div class="position-item">
+          <span class="position-team">AB</span>
+          <span class="position-role">顧問委員</span>
         </div>
       </div>
     </div>
