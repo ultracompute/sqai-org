@@ -13,7 +13,7 @@ links:
 
 ## About SQAI 2027
 
-The **International Summit on Quantum Artificial Intelligence (SQAI)** 2027 is the **4th edition** of the summit founded in 2021 — and its biggest yet. For the first time, SQAI expands into three connected tracks under one banner:
+The **International Summit on Quantum and Artificial Intelligence (SQAI)** 2027 is the **4th edition** of the summit founded in 2021 — and its biggest yet. For the first time, SQAI expands into three connected tracks under one banner:
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;">Academic Conference — peer-reviewed research, National Taiwan University, July 20, 2027</td></tr>

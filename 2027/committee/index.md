@@ -420,8 +420,16 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati?</a></h3>
-        <div class="member-title">Sponsorship Chair</div>
+        <div class="member-title">Panels Chair</div>
         <div class="member-affiliation">CuraQ Health CEO</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek?</a></h3>
+        <div class="member-title">Sponsorship Chair</div>
+        <div class="member-affiliation">QISCA President &amp; MIT Student</div>
       </div>
     </div>
     <div class="member-card">
@@ -516,6 +524,10 @@ title: "Committees"
       <div class="role-item">
         <h4>Sponsorship Chair</h4>
         <p>Develops strategies to secure financial support, creates sponsorship packages, and builds relationships with potential sponsors.</p>
+      </div>
+      <div class="role-item">
+        <h4>Panels Chair</h4>
+        <p>Curates and moderates panel discussions, bringing together speakers from research, industry, and policy.</p>
       </div>
       <div class="role-item">
         <h4>Publicity Chair</h4>

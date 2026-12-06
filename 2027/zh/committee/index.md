@@ -364,8 +364,16 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati?</a></h3>
-        <div class="member-title">贊助主席</div>
+        <div class="member-title">座談主席</div>
         <div class="member-affiliation">CuraQ Health 執行長</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek?</a></h3>
+        <div class="member-title">贊助主席</div>
+        <div class="member-affiliation">QISCA 會長、MIT 學生</div>
       </div>
     </div>
     <div class="member-card">
@@ -460,6 +468,10 @@ title: "委員會"
       <div class="role-item">
         <h4>贊助主席</h4>
         <p>制定並執行爭取財務支持的策略，建立贊助套餐並維繫潛在贊助商關係。</p>
+      </div>
+      <div class="role-item">
+        <h4>座談主席</h4>
+        <p>策劃並主持座談會，匯集研究、產業與政策領域的講者。</p>
       </div>
       <div class="role-item">
         <h4>宣傳主席</h4>

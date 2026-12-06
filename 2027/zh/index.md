@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "量子 AI 峰會"
-description: "第四屆量子人工智慧國際峰會 — 2027 年 7 月 20 至 22 日。<br>一個峰會，三大軌道：SQAI-A（學術會議）、SQAI-B（產業博覽會）、SQAI-C（資本高峰會 — 華盛頓特區與台北）。<br>於國立臺灣大學舉辦。"
+description: "第四屆量子與人工智慧國際峰會 — 2027 年 7 月 20 至 22 日。<br>一個峰會，三大軌道：SQAI-A（學術會議）、SQAI-B（產業博覽會）、SQAI-C（資本高峰會 — 華盛頓特區與台北）。<br>於國立臺灣大學舉辦。"
 header:
   img: "sqai-logo.png"
   img_dark: "sqai-logo.png"
@@ -14,7 +14,7 @@ links:
 
 ## 關於 SQAI 2027
 
-**量子人工智慧國際峰會（SQAI）** 2027 是自 2021 年創辦以來的**第四屆**峰會，也是規模最大的一屆。SQAI 首次擴展為三個相互連結的軌道：
+**量子與人工智慧國際峰會（SQAI）** 2027 是自 2021 年創辦以來的**第四屆**峰會，也是規模最大的一屆。SQAI 首次擴展為三個相互連結的軌道：
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;">學術會議 — 同行評審研究，國立臺灣大學，2027 年 7 月 20 日</td></tr>
