@@ -380,7 +380,7 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">Austin Hua</a></h3>
-        <div class="member-title">General Chair &amp; Webmaster</div>
+        <div class="member-title">General Chair</div>
         <div class="member-affiliation">SQAI Founder</div>
       </div>
     </div>
@@ -397,14 +397,14 @@ title: "Committees"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
         <div class="member-title">Publications Chair</div>
-        <div class="member-affiliation">PhD Candidate, Chung Yuan Christian University (CYCU)</div>
+        <div class="member-affiliation">PhD, Chung Yuan Christian University (CYCU)</div>
       </div>
     </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/leina.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan?</a></h3>
-        <div class="member-title">Student Program Chair</div>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan</a></h3>
+        <div class="member-title">Sponsorship Co-Chair</div>
         <div class="member-affiliation">Singapore Quantum Youth Collective (SQYC) Founder</div>
       </div>
     </div>
@@ -419,7 +419,7 @@ title: "Committees"
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
         <div class="member-title">Panels Chair</div>
         <div class="member-affiliation">CuraQ Health CEO</div>
       </div>
@@ -427,9 +427,9 @@ title: "Committees"
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
         <div class="member-title">Sponsorship Chair</div>
-        <div class="member-affiliation">QISCA President &amp; MIT Student</div>
+        <div class="member-affiliation">QISCA President</div>
       </div>
     </div>
     <div class="member-card">
@@ -512,10 +512,6 @@ title: "Committees"
       <div class="role-item">
         <h4>Publications Chair</h4>
         <p>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</p>
-      </div>
-      <div class="role-item">
-        <h4>Student Program Chair</h4>
-        <p>Leads student-focused programming and engagement, including student sessions, volunteers, and outreach to universities.</p>
       </div>
       <div class="role-item">
         <h4>Startups Chair</h4>

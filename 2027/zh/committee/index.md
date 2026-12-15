@@ -324,7 +324,7 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">華士頓</a></h3>
-        <div class="member-title">總主席暨網站管理員</div>
+        <div class="member-title">總主席</div>
         <div class="member-affiliation">SQAI 創辦人</div>
       </div>
     </div>
@@ -341,14 +341,14 @@ title: "委員會"
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
         <div class="member-title">出版主席</div>
-        <div class="member-affiliation">中原大學（CYCU）博士候選人</div>
+        <div class="member-affiliation">中原大學（CYCU）博士</div>
       </div>
     </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/leina.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan?</a></h3>
-        <div class="member-title">學生議程主席</div>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan</a></h3>
+        <div class="member-title">贊助共同主席</div>
         <div class="member-affiliation">新加坡量子青年聯盟（SQYC）創辦人</div>
       </div>
     </div>
@@ -363,7 +363,7 @@ title: "委員會"
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
         <div class="member-title">座談主席</div>
         <div class="member-affiliation">CuraQ Health 執行長</div>
       </div>
@@ -371,9 +371,9 @@ title: "委員會"
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
         <div class="member-title">贊助主席</div>
-        <div class="member-affiliation">QISCA 會長、MIT 學生</div>
+        <div class="member-affiliation">QISCA 會長</div>
       </div>
     </div>
     <div class="member-card">
@@ -456,10 +456,6 @@ title: "委員會"
       <div class="role-item">
         <h4>出版主席</h4>
         <p>監督大會論文集及錄取論文的準備、排版與發布事宜。</p>
-      </div>
-      <div class="role-item">
-        <h4>學生議程主席</h4>
-        <p>主導以學生為主的議程與參與活動，包括學生場次、志工招募及各大學推廣。</p>
       </div>
       <div class="role-item">
         <h4>新創主席</h4>
