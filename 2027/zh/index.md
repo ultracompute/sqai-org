@@ -56,10 +56,16 @@ SQAI 2027 圍繞量子 AI 領域需要連結的三個群體而規劃：
 
 SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。我們的目標是將這個峰會發展為持久的國際機構——我們計劃將此峰會持續舉辦至 2030 年代及以後。
 
-<figure style="margin: 1.5rem 0 0.5rem;">
-  <img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 委員會成員與講者，攝於國立臺灣大學" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
-  <figcaption style="color:#94a3b8; font-size:0.9rem; text-align:center; margin-top:0.5rem;"><em>SQAI 2026 委員會成員與講者，攝於國立臺灣大學</em></figcaption>
-</figure>
+<div style="display:flex; flex-wrap:wrap; gap:1rem; margin: 1.5rem 0 0.5rem;">
+  <figure style="flex: 1 1 240px; margin: 0;">
+    <img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 委員會成員與講者" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
+    <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2026 委員會成員與講者</em></figcaption>
+  </figure>
+  <figure style="flex: 1 1 240px; margin: 0;">
+    <img src="{{ site.baseurl }}/assets/images/sqai2026-registration.jpg" alt="SQAI 2026 報到現場，攝於臺大國家理論科學研究中心（NCTS）" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
+    <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2026 報到現場，攝於臺大國家理論科學研究中心（NCTS）</em></figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -68,24 +74,24 @@ SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。�
 <div class="mt-3">
 
 <div class="org-row mb-4">
-  <a href="https://ultracompute.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/uci_sqai.png" alt="ULTRACOMPUTE" style="height: 72px; width: auto;" /></a>
+  <a href="https://ultracompute.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/uci-logo.png" alt="ULTRACOMPUTE" style="height: 44px; width: auto;" /></a>
   <p class="mb-0"><a href="https://ultracompute.com" target="_blank" rel="noopener">ULTRACOMPUTE</a>（UCI）是一個位於華盛頓特區的非營利組織，致力於推動量子軟體研究。UCI 創辦人 Austin Hua 於 2021 年創立 SQAI，為全球首個專注於量子 AI 的學術會議。</p>
 </div>
 
 <div class="org-row mb-4">
-  <a href="https://icunit.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/icu_nobg.png" alt="ICUnit" style="height: 60px; width: auto;" /></a>
+  <a href="https://icunit.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/icu-logo.png" alt="ICUnit" style="height: 44px; width: auto;" /></a>
   <p class="mb-0"><a href="https://icunit.com" target="_blank" rel="noopener">ICUnit（ICU）</a>是 ULTRACOMPUTE 的姊妹機構，致力於推動 qubit 作為標準量測單位，以及腦機介面（BCI）軟硬體研究。</p>
 </div>
 
 <div class="org-row mb-4">
-  <a href="https://ntuqc.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo.png" alt="臺大量子應用社" style="height: 60px; width: auto;" /></a>
+  <a href="https://ntuqc.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo-crop.png" alt="臺大量子應用社" style="height: 52px; width: auto;" /></a>
   <div class="mb-0">
     <p class="mb-0"><a href="https://ntuqc.com" target="_blank" rel="noopener">臺大量子應用社</a>（NTU Quantum Club）是國立臺灣大學的學生社團，致力於推廣量子科學與技術在台大校園的普及化，讓學生了解量子物理、量子計算等前沿領域。NTUQC 打造跨領域、跨世代的學習與交流平台，讓學生得以結識志同道合的夥伴、業界先驅、教授與研究者，共同邁向量子時代。</p>
   </div>
 </div>
 
 <div class="org-row mb-4">
-  <a href="https://www.qisca.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="height: 72px; width: auto;" /></a>
+  <a href="https://www.qisca.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="height: 80px; width: auto;" /></a>
   <p class="mb-0"><a href="https://www.qisca.org/" target="_blank" rel="noopener">QISCA</a>（Quantum Information Science Club Association，量子資訊科學社團聯盟）是由南韓各地學生自主經營的量子社團所組成的全國性網絡，成員遍及首爾大學、KAIST、高麗大學、延世大學、DGIST 及慶熙大學等校。QISCA 為 SQAI 2027 的共同主辦單位。</p>
 </div>
 
@@ -98,7 +104,7 @@ SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。�
 <div class="mt-3">
 
 <div class="org-row mb-4">
-  <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 72px; width: auto;" /></a>
+  <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 88px; width: auto;" /></a>
   <p class="mb-0"><a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">大華府及巴城地區臺灣大學校友會</a>（NTUAA-DC）成立於 1973 年，服務大華府及巴爾的摩地區的臺大校友。NTUAA-DC 為 SQAI 2027 的社群合作夥伴。</p>
 </div>
 
