@@ -83,6 +83,11 @@ SQAI was founded in 2021 as the world's first academic conference dedicated to q
   </div>
 </div>
 
+<div class="org-row mb-4">
+  <a href="https://www.qisca.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="height: 72px; width: auto;" /></a>
+  <p class="mb-0"><a href="https://www.qisca.org/" target="_blank" rel="noopener">QISCA</a> (Quantum Information Science Club Association) is a nationwide network of student-led quantum clubs across South Korea, spanning universities including Seoul National University, KAIST, Korea University, Yonsei University, DGIST, and Kyung Hee University. QISCA is a co-organizer of SQAI 2027.</p>
+</div>
+
 </div>
 
 ## Community Partners
