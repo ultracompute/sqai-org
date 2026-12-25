@@ -16,20 +16,20 @@ links:
 The **International Summit on Quantum and Artificial Intelligence (SQAI)** 2027 is the **4th edition** of the summit founded in 2021 — and its biggest yet. For the first time, SQAI expands into three connected tracks under one banner:
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;">Academic Conference — peer-reviewed research, National Taiwan University, July 20, 2027</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;">Industry Expo — companies, startups, and demos, National Taiwan University, July 21, 2027</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-C</strong></td><td style="padding: 0.3rem 0;">Capital Summit — government, policy, and investment, in Washington, DC (July 21) and Taipei (July 22)</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;">Academic Conference — peer-reviewed research, National Taiwan University, Taipei, July 20, 2027</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;">Industry Expo — companies, startups, and demos, Washington, DC area, July 27, 2027</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-C</strong></td><td style="padding: 0.3rem 0;">Capital Summit — government, policy, and investment, Washington, DC area, July 27, 2027</td></tr>
 </table>
 
 <p style="color:#94a3b8; font-size:0.9rem;">Full details for each track are on the <a href="{{ site.baseurl }}/program/">Program</a> page.</p>
 
 ---
 
-## July 20–22, 2027
+## July 20 &amp; 27, 2027
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Dates</strong></td><td style="padding: 0.3rem 0;">July 20–22, 2027</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Location</strong></td><td style="padding: 0.3rem 0;">National Taiwan University (SQAI-A, SQAI-B, SQAI-C Taipei) &amp; Washington, DC area (SQAI-C DC)</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Dates</strong></td><td style="padding: 0.3rem 0;">July 20, 2027 (Taipei) &amp; July 27, 2027 (Washington, DC area) — tentative</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Location</strong></td><td style="padding: 0.3rem 0;">National Taiwan University, Taipei (SQAI-A) &amp; Washington, DC area (SQAI-B, SQAI-C)</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Format</strong></td><td style="padding: 0.3rem 0;">In-person with livestreamed sessions</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Contact</strong></td><td style="padding: 0.3rem 0;"><a href="mailto:info@sqai.org">info@sqai.org</a></td></tr>
 </table>
@@ -47,7 +47,7 @@ SQAI 2027 is structured around three audiences that quantum AI needs to bring to
 
 - **SQAI-A: Research & Technology** — researchers, papers, peer review, technical talks.
 - **SQAI-B: Industry & Innovation Expo** — where quantum AI meets the market: companies, startups, demos, partnerships.
-- **SQAI-C: Capital & Policy Summit** — where quantum AI meets capital, government, and national strategy, with linked sessions in Washington, DC and Taipei.
+- **SQAI-C: Capital & Policy Summit** — where quantum AI meets capital, government, and national strategy, held in the Washington, DC area.
 
 ---
 
@@ -81,6 +81,17 @@ SQAI was founded in 2021 as the world's first academic conference dedicated to q
   <div class="mb-0">
     <p class="mb-0">The <a href="https://ntuqc.com" target="_blank" rel="noopener">NTU Quantum Club</a> (臺大量子應用社) is a student organization at National Taiwan University dedicated to promoting quantum science and technology on campus. NTUQC fosters an interdisciplinary, cross-generational platform connecting students with industry leaders, professors, and researchers to advance together into the quantum era.</p>
   </div>
+</div>
+
+</div>
+
+## Community Partners
+
+<div class="mt-3">
+
+<div class="org-row mb-4">
+  <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 72px; width: auto;" /></a>
+  <p class="mb-0">The <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">National Taiwan University Alumni Association in the Washington-Baltimore Area</a> (NTUAA-DC, 大華府及巴城地區臺灣大學校友會) was established in 1973 to serve NTU alumni in the Washington, DC and Baltimore region. NTUAA-DC joins SQAI 2027 as a Community Partner.</p>
 </div>
 
 </div>

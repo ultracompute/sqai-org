@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "量子 AI 峰會"
-description: "第四屆量子與人工智慧國際峰會 — 2027 年 7 月 20 至 22 日。<br>一個峰會，三大軌道：SQAI-A（學術會議）、SQAI-B（產業博覽會）、SQAI-C（資本高峰會 — 華盛頓特區與台北）。<br>於國立臺灣大學舉辦。"
+description: "第四屆量子與人工智慧國際峰會 — 2027 年 7 月 20 日（台北）及 7 月 27 日（華盛頓特區地區）（暫定）。<br>一個峰會，三大軌道：SQAI-A（學術會議）、SQAI-B（產業博覽會）、SQAI-C（資本高峰會）。<br>SQAI-A 於國立臺灣大學舉辦；SQAI-B 與 SQAI-C 於華盛頓特區地區舉辦。"
 header:
   img: "sqai-logo.png"
   img_dark: "sqai-logo.png"
@@ -17,20 +17,20 @@ links:
 **量子與人工智慧國際峰會（SQAI）** 2027 是自 2021 年創辦以來的**第四屆**峰會，也是規模最大的一屆。SQAI 首次擴展為三個相互連結的軌道：
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;">學術會議 — 同行評審研究，國立臺灣大學，2027 年 7 月 20 日</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;">產業博覽會 — 企業、新創與展示，國立臺灣大學，2027 年 7 月 21 日</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-C</strong></td><td style="padding: 0.3rem 0;">資本高峰會 — 政府、政策與投資，分別於華盛頓特區（7/21）及台北（7/22）舉行</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;">學術會議 — 同行評審研究，台北國立臺灣大學，2027 年 7 月 20 日</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;">產業博覽會 — 企業、新創與展示，華盛頓特區地區，2027 年 7 月 27 日</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-C</strong></td><td style="padding: 0.3rem 0;">資本高峰會 — 政府、政策與投資，華盛頓特區地區，2027 年 7 月 27 日</td></tr>
 </table>
 
 <p style="color:#94a3b8; font-size:0.9rem;">各軌道詳情請見<a href="{{ site.baseurl }}/zh/program/">議程</a>頁面。</p>
 
 ---
 
-## 2027 年 7 月 20–22 日
+## 2027 年 7 月 20 日及 27 日
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>日期</strong></td><td style="padding: 0.3rem 0;">2027 年 7 月 20–22 日</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>地點</strong></td><td style="padding: 0.3rem 0;">國立臺灣大學（SQAI-A、SQAI-B、SQAI-C 台北場）及華盛頓特區地區（SQAI-C DC 場）</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>日期</strong></td><td style="padding: 0.3rem 0;">2027 年 7 月 20 日（台北）及 7 月 27 日（華盛頓特區地區）— 暫定</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>地點</strong></td><td style="padding: 0.3rem 0;">台北國立臺灣大學（SQAI-A）及華盛頓特區地區（SQAI-B、SQAI-C）</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>形式</strong></td><td style="padding: 0.3rem 0;">現場舉辦並提供線上直播</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>聯絡方式</strong></td><td style="padding: 0.3rem 0;"><a href="mailto:info@sqai.org">info@sqai.org</a></td></tr>
 </table>
@@ -48,7 +48,7 @@ SQAI 2027 圍繞量子 AI 領域需要連結的三個群體而規劃：
 
 - **SQAI-A：研究與技術** — 研究者、論文、同行評審、技術演講。
 - **SQAI-B：產業與創新博覽會** — 量子 AI 與市場的交會點：企業、新創、展示、合作夥伴。
-- **SQAI-C：資本與政策高峰會** — 量子 AI 與資本、政府及國家戰略的交會點，串連華盛頓特區與台北場次。
+- **SQAI-C：資本與政策高峰會** — 量子 AI 與資本、政府及國家戰略的交會點，於華盛頓特區地區舉行。
 
 ---
 
@@ -82,6 +82,19 @@ SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。�
   <div class="mb-0">
     <p class="mb-0"><a href="https://ntuqc.com" target="_blank" rel="noopener">臺大量子應用社</a>（NTU Quantum Club）是國立臺灣大學的學生社團，致力於推廣量子科學與技術在台大校園的普及化，讓學生了解量子物理、量子計算等前沿領域。NTUQC 打造跨領域、跨世代的學習與交流平台，讓學生得以結識志同道合的夥伴、業界先驅、教授與研究者，共同邁向量子時代。</p>
   </div>
+</div>
+
+</div>
+
+---
+
+## 社群合作夥伴
+
+<div class="mt-3">
+
+<div class="org-row mb-4">
+  <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 72px; width: auto;" /></a>
+  <p class="mb-0"><a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">大華府及巴城地區臺灣大學校友會</a>（NTUAA-DC）成立於 1973 年，服務大華府及巴爾的摩地區的臺大校友。NTUAA-DC 為 SQAI 2027 的社群合作夥伴。</p>
 </div>
 
 </div>
