@@ -340,7 +340,7 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
-        <div class="member-title">出版主席</div>
+        <div class="member-title">技術議程主席</div>
         <div class="member-affiliation">中原大學（CYCU）博士</div>
       </div>
     </div>
@@ -426,7 +426,7 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
         <h3 class="member-name">待公布</h3>
-        <div class="member-title">技術議程主席</div>
+        <div class="member-title">出版主席</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
@@ -512,12 +512,11 @@ title: "委員會"
   -->
   <div class="committee-members">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
         <div class="member-title">技術議程主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
+        <div class="member-affiliation">中原大學（CYCU）博士</div>
       </div>
     </div>
     <div class="member-card">
@@ -710,7 +709,7 @@ title: "委員會"
       <div class="open-positions">
         <div class="position-item">
           <span class="position-team">OC</span>
-          <span class="position-role">技術議程主席</span>
+          <span class="position-role">出版主席</span>
         </div>
         <div class="position-item">
           <span class="position-team">OC</span>

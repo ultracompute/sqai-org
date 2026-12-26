@@ -396,7 +396,7 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
-        <div class="member-title">Publications Chair</div>
+        <div class="member-title">TPC Chair</div>
         <div class="member-affiliation">PhD, Chung Yuan Christian University (CYCU)</div>
       </div>
     </div>
@@ -482,7 +482,7 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
         <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">TPC Chair</div>
+        <div class="member-title">Publications Chair</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
@@ -568,12 +568,11 @@ title: "Committees"
   -->
   <div class="committee-members">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
         <div class="member-title">TPC Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
+        <div class="member-affiliation">PhD, Chung Yuan Christian University (CYCU)</div>
       </div>
     </div>
     <div class="member-card">
@@ -766,7 +765,7 @@ title: "Committees"
       <div class="open-positions">
         <div class="position-item">
           <span class="position-team">OC</span>
-          <span class="position-role">TPC Chair</span>
+          <span class="position-role">Publications Chair</span>
         </div>
         <div class="position-item">
           <span class="position-team">OC</span>
