@@ -70,46 +70,59 @@ SQAI was founded in 2021 as the world's first academic conference dedicated to q
 
 ## Hosted by
 
-<div class="mt-3">
+<style>
+.org-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.org-card { display: flex; flex-direction: column; padding: 1.1rem; border: 1px solid var(--bs-border-color); border-radius: 12px; background: var(--bs-tertiary-bg); color: inherit !important; text-decoration: none !important; transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
+a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shadow: 0 6px 18px rgba(13,148,136,.18); }
+.org-card-logo { height: 96px; display: flex; align-items: center; justify-content: center; margin-bottom: .8rem; }
+.org-card-logo img { max-width: 100%; width: auto; object-fit: contain; }
+.org-card-name { font-size: 1.05rem; font-weight: 600; margin: 0 0 .25rem; text-align: center; }
+.org-card-role { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: #0d9488; text-align: center; margin-bottom: .6rem; font-weight: 600; }
+.org-card-desc { font-size: .85rem; line-height: 1.5; color: var(--bs-secondary-color); margin: 0; }
+</style>
 
-<div class="org-row mb-4">
-  <a href="https://ultracompute.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/uci-logo.png" alt="ULTRACOMPUTE" style="height: 44px; width: auto;" /></a>
-  <p class="mb-0"><a href="https://ultracompute.com" target="_blank" rel="noopener">ULTRACOMPUTE</a> (UCI) is a Washington, D.C. nonprofit organization dedicated to advancing quantum software research. UCI's founder, Austin Hua, founded SQAI in 2021 as the world's first academic conference dedicated to quantum AI.</p>
+<div class="org-grid">
+  <a class="org-card" href="https://ultracompute.com" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/uci-logo.png" alt="ULTRACOMPUTE" style="max-height: 56px;" /></div>
+    <div class="org-card-name">ULTRACOMPUTE</div>
+    <div class="org-card-role">Host</div>
+    <p class="org-card-desc">ULTRACOMPUTE (UCI) is a Washington, D.C. nonprofit organization dedicated to advancing quantum software research. UCI's founder, Austin Hua, founded SQAI in 2021 as the world's first academic conference dedicated to quantum AI.</p>
+  </a>
+  <a class="org-card" href="https://icunit.com" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/icu-logo.png" alt="ICUnit" style="max-height: 56px;" /></div>
+    <div class="org-card-name">ICUnit</div>
+    <div class="org-card-role">Host</div>
+    <p class="org-card-desc">ICUnit (ICU) is a sister company of ULTRACOMPUTE advancing the qubit as a standard measurement unit and BCI hardware/software research.</p>
+  </a>
+  <a class="org-card" href="https://ntuqc.com" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo-crop.png" alt="NTU Quantum Club" style="max-height: 60px;" /></div>
+    <div class="org-card-name">NTU Quantum Club</div>
+    <div class="org-card-role">Host</div>
+    <p class="org-card-desc">The NTU Quantum Club (臺大量子應用社) is a student organization at National Taiwan University dedicated to promoting quantum science and technology on campus. NTUQC fosters an interdisciplinary, cross-generational platform connecting students with industry leaders, professors, and researchers to advance together into the quantum era.</p>
+  </a>
+  <a class="org-card" href="https://www.qisca.org/" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="max-height: 88px;" /></div>
+    <div class="org-card-name">QISCA</div>
+    <div class="org-card-role">Co-organizer</div>
+    <p class="org-card-desc">QISCA (Quantum Information Science Club Association) is a nationwide network of student-led quantum clubs across South Korea, spanning universities including Seoul National University, KAIST, Korea University, Yonsei University, DGIST, and Kyung Hee University. QISCA is a co-organizer of SQAI 2027.</p>
+  </a>
 </div>
 
-<div class="org-row mb-4">
-  <a href="https://icunit.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/icu-logo.png" alt="ICUnit" style="height: 44px; width: auto;" /></a>
-  <p class="mb-0"><a href="https://icunit.com" target="_blank" rel="noopener">ICUnit (ICU)</a> is a sister company of ULTRACOMPUTE advancing the qubit as a standard measurement unit and BCI hardware/software research.</p>
-</div>
+## Promotional Partners
 
-<div class="org-row mb-4">
-  <a href="https://ntuqc.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo-crop.png" alt="NTU Quantum Club" style="height: 52px; width: auto;" /></a>
-  <div class="mb-0">
-    <p class="mb-0">The <a href="https://ntuqc.com" target="_blank" rel="noopener">NTU Quantum Club</a> (臺大量子應用社) is a student organization at National Taiwan University dedicated to promoting quantum science and technology on campus. NTUQC fosters an interdisciplinary, cross-generational platform connecting students with industry leaders, professors, and researchers to advance together into the quantum era.</p>
+<div class="org-grid">
+  <a class="org-card" href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="max-height: 88px;" /></div>
+    <div class="org-card-name">NTUAA-DC</div>
+    <div class="org-card-role">Promotional Partner</div>
+    <p class="org-card-desc">The National Taiwan University Alumni Association in the Washington-Baltimore Area (NTUAA-DC, 大華府及巴城地區臺灣大學校友會) was established in 1973 to serve NTU alumni in the Washington, DC and Baltimore region. NTUAA-DC joins SQAI 2027 as a Promotional Partner.</p>
+  </a>
+  <div class="org-card">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="max-height: 88px;" /></div>
+    <div class="org-card-name">NTU ESA</div>
+    <div class="org-card-role">Promotional Partner</div>
+    <p class="org-card-desc">NTU European Student Association (NTU ESA, 台大歐洲同學會) is a student association connecting NTU's European student community. NTU ESA joins SQAI 2027 as a Promotional Partner.</p>
   </div>
-</div>
-
-<div class="org-row mb-4">
-  <a href="https://www.qisca.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="height: 80px; width: auto;" /></a>
-  <p class="mb-0"><a href="https://www.qisca.org/" target="_blank" rel="noopener">QISCA</a> (Quantum Information Science Club Association) is a nationwide network of student-led quantum clubs across South Korea, spanning universities including Seoul National University, KAIST, Korea University, Yonsei University, DGIST, and Kyung Hee University. QISCA is a co-organizer of SQAI 2027.</p>
-</div>
-
-</div>
-
-## Partners
-
-<div class="mt-3">
-
-<div class="org-row mb-4">
-  <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 88px; width: auto;" /></a>
-  <p class="mb-0">The <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">National Taiwan University Alumni Association in the Washington-Baltimore Area</a> (NTUAA-DC, 大華府及巴城地區臺灣大學校友會) was established in 1973 to serve NTU alumni in the Washington, DC and Baltimore region. NTUAA-DC joins SQAI 2027 as a Community Partner.</p>
-</div>
-
-<div class="org-row mb-4">
-  <span class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="height: 88px; width: auto;" /></span>
-  <p class="mb-0">NTU European Student Association (NTU ESA, 台大歐洲同學會) is a student association connecting NTU's European student community. NTU ESA joins SQAI 2027 as a Promotional Partner.</p>
-</div>
-
 </div>
 
 ---

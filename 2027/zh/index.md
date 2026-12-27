@@ -71,46 +71,57 @@ SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。�
 
 ## 主辦單位
 
-<div class="mt-3">
+<style>
+.org-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.org-card { display: flex; flex-direction: column; padding: 1.1rem; border: 1px solid var(--bs-border-color); border-radius: 12px; background: var(--bs-tertiary-bg); color: inherit !important; text-decoration: none !important; transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
+a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shadow: 0 6px 18px rgba(13,148,136,.18); }
+.org-card-logo { height: 96px; display: flex; align-items: center; justify-content: center; margin-bottom: .8rem; }
+.org-card-logo img { max-width: 100%; width: auto; object-fit: contain; }
+.org-card-name { font-size: 1.05rem; font-weight: 600; margin: 0 0 .25rem; text-align: center; }
+.org-card-role { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: #0d9488; text-align: center; margin-bottom: .6rem; font-weight: 600; }
+.org-card-desc { font-size: .85rem; line-height: 1.5; color: var(--bs-secondary-color); margin: 0; }
+</style>
 
-<div class="org-row mb-4">
-  <a href="https://ultracompute.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/uci-logo.png" alt="ULTRACOMPUTE" style="height: 44px; width: auto;" /></a>
-  <p class="mb-0"><a href="https://ultracompute.com" target="_blank" rel="noopener">ULTRACOMPUTE</a>（UCI）是一個位於華盛頓特區的非營利組織，致力於推動量子軟體研究。UCI 創辦人 Austin Hua 於 2021 年創立 SQAI，為全球首個專注於量子 AI 的學術會議。</p>
+<div class="org-grid">
+  <a class="org-card" href="https://ultracompute.com" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/uci-logo.png" alt="ULTRACOMPUTE" style="max-height: 56px;" /></div>
+    <div class="org-card-name">ULTRACOMPUTE</div>
+    <div class="org-card-role">主辦單位</div>
+    <p class="org-card-desc">ULTRACOMPUTE（UCI）是一個位於華盛頓特區的非營利組織，致力於推動量子軟體研究。UCI 創辦人 Austin Hua 於 2021 年創立 SQAI，為全球首個專注於量子 AI 的學術會議。</p>
+  </a>
+  <a class="org-card" href="https://icunit.com" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/icu-logo.png" alt="ICUnit" style="max-height: 56px;" /></div>
+    <div class="org-card-name">ICUnit</div>
+    <div class="org-card-role">主辦單位</div>
+    <p class="org-card-desc">ICUnit（ICU）是 ULTRACOMPUTE 的姊妹機構，致力於推動 qubit 作為標準量測單位，以及腦機介面（BCI）軟硬體研究。</p>
+  </a>
+  <a class="org-card" href="https://ntuqc.com" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo-crop.png" alt="臺大量子應用社" style="max-height: 60px;" /></div>
+    <div class="org-card-name">臺大量子應用社</div>
+    <div class="org-card-role">主辦單位</div>
+    <p class="org-card-desc">臺大量子應用社（NTU Quantum Club）是國立臺灣大學的學生社團，致力於推廣量子科學與技術在台大校園的普及化，讓學生了解量子物理、量子計算等前沿領域。NTUQC 打造跨領域、跨世代的學習與交流平台，讓學生得以結識志同道合的夥伴、業界先驅、教授與研究者，共同邁向量子時代。</p>
+  </a>
+  <a class="org-card" href="https://www.qisca.org/" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="max-height: 88px;" /></div>
+    <div class="org-card-name">QISCA</div>
+    <div class="org-card-role">共同主辦單位</div>
+    <p class="org-card-desc">QISCA（Quantum Information Science Club Association，量子資訊科學社團聯盟）是由南韓各地學生自主經營的量子社團所組成的全國性網絡，成員遍及首爾大學、KAIST、高麗大學、延世大學、DGIST 及慶熙大學等校。QISCA 為 SQAI 2027 的共同主辦單位。</p>
+  </a>
 </div>
 
-<div class="org-row mb-4">
-  <a href="https://icunit.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/icu-logo.png" alt="ICUnit" style="height: 44px; width: auto;" /></a>
-  <p class="mb-0"><a href="https://icunit.com" target="_blank" rel="noopener">ICUnit（ICU）</a>是 ULTRACOMPUTE 的姊妹機構，致力於推動 qubit 作為標準量測單位，以及腦機介面（BCI）軟硬體研究。</p>
-</div>
+## 宣傳合作夥伴
 
-<div class="org-row mb-4">
-  <a href="https://ntuqc.com" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo-crop.png" alt="臺大量子應用社" style="height: 52px; width: auto;" /></a>
-  <div class="mb-0">
-    <p class="mb-0"><a href="https://ntuqc.com" target="_blank" rel="noopener">臺大量子應用社</a>（NTU Quantum Club）是國立臺灣大學的學生社團，致力於推廣量子科學與技術在台大校園的普及化，讓學生了解量子物理、量子計算等前沿領域。NTUQC 打造跨領域、跨世代的學習與交流平台，讓學生得以結識志同道合的夥伴、業界先驅、教授與研究者，共同邁向量子時代。</p>
+<div class="org-grid">
+  <a class="org-card" href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="max-height: 88px;" /></div>
+    <div class="org-card-name">NTUAA-DC</div>
+    <div class="org-card-role">宣傳合作夥伴</div>
+    <p class="org-card-desc">大華府及巴城地區臺灣大學校友會（NTUAA-DC）成立於 1973 年，服務大華府及巴爾的摩地區的臺大校友。NTUAA-DC 為 SQAI 2027 的宣傳合作夥伴。</p>
+  </a>
+  <div class="org-card">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="max-height: 88px;" /></div>
+    <div class="org-card-name">台大歐洲同學會</div>
+    <div class="org-card-role">宣傳合作夥伴</div>
+    <p class="org-card-desc">台大歐洲同學會（NTU European Student Association，NTU ESA）是連結臺大歐洲學生社群的學生組織。NTU ESA 為 SQAI 2027 的宣傳合作夥伴。</p>
   </div>
-</div>
-
-<div class="org-row mb-4">
-  <a href="https://www.qisca.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="height: 80px; width: auto;" /></a>
-  <p class="mb-0"><a href="https://www.qisca.org/" target="_blank" rel="noopener">QISCA</a>（Quantum Information Science Club Association，量子資訊科學社團聯盟）是由南韓各地學生自主經營的量子社團所組成的全國性網絡，成員遍及首爾大學、KAIST、高麗大學、延世大學、DGIST 及慶熙大學等校。QISCA 為 SQAI 2027 的共同主辦單位。</p>
-</div>
-
-</div>
-
----
-
-## 合作夥伴
-
-<div class="mt-3">
-
-<div class="org-row mb-4">
-  <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 88px; width: auto;" /></a>
-  <p class="mb-0"><a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">大華府及巴城地區臺灣大學校友會</a>（NTUAA-DC）成立於 1973 年，服務大華府及巴爾的摩地區的臺大校友。NTUAA-DC 為 SQAI 2027 的社群合作夥伴。</p>
-</div>
-
-<div class="org-row mb-4">
-  <span class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="height: 88px; width: auto;" /></span>
-  <p class="mb-0">台大歐洲同學會（NTU European Student Association，NTU ESA）是連結臺大歐洲學生社群的學生組織。NTU ESA 為 SQAI 2027 的宣傳合作夥伴。</p>
-</div>
-
 </div>
