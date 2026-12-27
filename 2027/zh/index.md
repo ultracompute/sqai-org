@@ -104,8 +104,8 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
   <a class="org-card" href="https://www.qisca.org/" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="max-height: 88px;" /></div>
     <div class="org-card-name">QISCA</div>
-    <div class="org-card-role">共同主辦單位</div>
-    <p class="org-card-desc">QISCA（Quantum Information Science Club Association，量子資訊科學社團聯盟）是由南韓各地學生自主經營的量子社團所組成的全國性網絡，成員遍及首爾大學、KAIST、高麗大學、延世大學、DGIST 及慶熙大學等校。QISCA 為 SQAI 2027 的共同主辦單位。</p>
+    <div class="org-card-role">主辦單位</div>
+    <p class="org-card-desc">QISCA（Quantum Information Science Club Association，量子資訊科學社團聯盟）是由南韓各地學生自主經營的量子社團所組成的全國性網絡，成員遍及首爾大學、KAIST、高麗大學、延世大學、DGIST 及慶熙大學等校。</p>
   </a>
 </div>
 

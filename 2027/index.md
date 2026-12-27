@@ -103,8 +103,8 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
   <a class="org-card" href="https://www.qisca.org/" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/qisca.png" alt="QISCA" style="max-height: 88px;" /></div>
     <div class="org-card-name">QISCA</div>
-    <div class="org-card-role">Co-organizer</div>
-    <p class="org-card-desc">QISCA (Quantum Information Science Club Association) is a nationwide network of student-led quantum clubs across South Korea, spanning universities including Seoul National University, KAIST, Korea University, Yonsei University, DGIST, and Kyung Hee University. QISCA is a co-organizer of SQAI 2027.</p>
+    <div class="org-card-role">Host</div>
+    <p class="org-card-desc">QISCA (Quantum Information Science Club Association) is a nationwide network of student-led quantum clubs across South Korea, spanning universities including Seoul National University, KAIST, Korea University, Yonsei University, DGIST, and Kyung Hee University.</p>
   </a>
 </div>
 
