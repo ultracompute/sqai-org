@@ -117,12 +117,12 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
     <div class="org-card-role">Promotional Partner</div>
     <p class="org-card-desc">The National Taiwan University Alumni Association in the Washington-Baltimore Area (NTUAA-DC, 大華府及巴城地區臺灣大學校友會) was established in 1973 to serve NTU alumni in the Washington, DC and Baltimore region. NTUAA-DC joins SQAI 2027 as a Promotional Partner.</p>
   </a>
-  <div class="org-card">
+  <a class="org-card" href="https://www.instagram.com/ntu_esa/" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="max-height: 88px;" /></div>
     <div class="org-card-name">NTU ESA</div>
     <div class="org-card-role">Promotional Partner</div>
     <p class="org-card-desc">NTU European Student Association (NTU ESA, 台大歐洲同學會) is a student association connecting NTU's European student community. NTU ESA joins SQAI 2027 as a Promotional Partner.</p>
-  </div>
+  </a>
 </div>
 
 ---

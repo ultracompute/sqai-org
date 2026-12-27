@@ -118,10 +118,10 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
     <div class="org-card-role">宣傳合作夥伴</div>
     <p class="org-card-desc">大華府及巴城地區臺灣大學校友會（NTUAA-DC）成立於 1973 年，服務大華府及巴爾的摩地區的臺大校友。NTUAA-DC 為 SQAI 2027 的宣傳合作夥伴。</p>
   </a>
-  <div class="org-card">
+  <a class="org-card" href="https://www.instagram.com/ntu_esa/" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="max-height: 88px;" /></div>
     <div class="org-card-name">台大歐洲同學會</div>
     <div class="org-card-role">宣傳合作夥伴</div>
     <p class="org-card-desc">台大歐洲同學會（NTU European Student Association，NTU ESA）是連結臺大歐洲學生社群的學生組織。NTU ESA 為 SQAI 2027 的宣傳合作夥伴。</p>
-  </div>
+  </a>
 </div>
