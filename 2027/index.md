@@ -96,13 +96,18 @@ SQAI was founded in 2021 as the world's first academic conference dedicated to q
 
 </div>
 
-## Community Partners
+## Partners
 
 <div class="mt-3">
 
 <div class="org-row mb-4">
   <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 88px; width: auto;" /></a>
   <p class="mb-0">The <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">National Taiwan University Alumni Association in the Washington-Baltimore Area</a> (NTUAA-DC, 大華府及巴城地區臺灣大學校友會) was established in 1973 to serve NTU alumni in the Washington, DC and Baltimore region. NTUAA-DC joins SQAI 2027 as a Community Partner.</p>
+</div>
+
+<div class="org-row mb-4">
+  <span class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="height: 88px; width: auto;" /></span>
+  <p class="mb-0">NTU European Student Association (NTU ESA, 台大歐洲同學會) is a student association connecting NTU's European student community. NTU ESA joins SQAI 2027 as a Promotional Partner.</p>
 </div>
 
 </div>

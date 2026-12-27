@@ -99,13 +99,18 @@ SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。�
 
 ---
 
-## 社群合作夥伴
+## 合作夥伴
 
 <div class="mt-3">
 
 <div class="org-row mb-4">
   <a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener" class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuaadc.png" alt="NTUAA-DC" style="height: 88px; width: auto;" /></a>
   <p class="mb-0"><a href="https://www.ntuaa-dc.org/" target="_blank" rel="noopener">大華府及巴城地區臺灣大學校友會</a>（NTUAA-DC）成立於 1973 年，服務大華府及巴爾的摩地區的臺大校友。NTUAA-DC 為 SQAI 2027 的社群合作夥伴。</p>
+</div>
+
+<div class="org-row mb-4">
+  <span class="org-logo"><img src="{{ site.baseurl }}/assets/images/ntuesa.png" alt="NTU ESA" style="height: 88px; width: auto;" /></span>
+  <p class="mb-0">台大歐洲同學會（NTU European Student Association，NTU ESA）是連結臺大歐洲學生社群的學生組織。NTU ESA 為 SQAI 2027 的宣傳合作夥伴。</p>
 </div>
 
 </div>
