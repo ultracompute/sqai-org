@@ -82,6 +82,8 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
 .org-card-cta { border-style: dashed; border-width: 2px; border-color: #0d9488; background: rgba(13,148,136,.06); justify-content: center; text-align: center; }
 .org-card-cta .org-card-logo { font-size: 2.6rem; font-weight: 300; color: #0d9488; height: 64px; margin-bottom: .4rem; }
 .org-card-cta .org-card-desc { text-align: center; }
+.org-card-link { display: block; margin-top: .6rem; color: #0d9488; font-weight: 600; }
+a.org-card:hover .org-card-link { text-decoration: underline; }
 </style>
 
 <div class="org-grid">
@@ -118,7 +120,7 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
     <div class="org-card-logo">+</div>
     <div class="org-card-name">Become Our First Sponsor</div>
     <div class="org-card-role">Diamond · Platinum · Gold · Silver · Bronze</div>
-    <p class="org-card-desc">Put your brand in front of researchers, founders, and investors in quantum and AI across Taipei and Washington, DC. See sponsorship options &rarr;</p>
+    <p class="org-card-desc">Put your brand in front of researchers, founders, and investors in quantum and AI across Taipei and Washington, DC. <span class="org-card-link">See sponsorship options &rarr;</span></p>
   </a>
 </div>
 
