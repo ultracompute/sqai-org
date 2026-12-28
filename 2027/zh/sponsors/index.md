@@ -49,23 +49,31 @@ title: 贊助商
   margin-bottom: 2rem;
 }
 .section-box h2 { margin-top: 0; }
+.tier-card { border-style: dashed; }
+.price-note { display: block; font-size: 0.75rem; font-weight: 500; color: var(--bs-secondary-color); text-transform: uppercase; letter-spacing: .05em; margin-top: .15rem; }
+.status-pill { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: .2rem .7rem; border-radius: 999px; margin-bottom: .75rem; }
+.pill-early { background: #0d9488; color: #fff; }
+.pill-draft { background: rgba(251,191,36,.15); color: #d97706; border: 1px solid #fbbf24; }
 </style>
 
 <div class="sponsor-callout">
   <h2>SQAI 2027 現正招募贊助商</h2>
   <p>我們正積極為 SQAI-A（學術會議）、SQAI-B（產業博覽會）及 SQAI-C（資本高峰會）招募贊助商。歡迎加入我們，共同推動量子 AI 研究，並連結全球量子計算社群。</p>
-  <p><a href="mailto:info@sqai.org" class="btn btn-primary">聯絡我們洽詢贊助</a></p>
+  <span class="status-pill pill-early">早鳥優惠</span>
+  <p><strong>SQAI 2027 贊助方案仍在規劃中。</strong>提早確定贊助的單位將享有早鳥折扣（以最終定價為基準），並可參與規劃其贊助方案內容。</p>
+  <p><a href="mailto:info@sqai.org?subject=SQAI%202027%20Early-Bird%20Sponsorship" class="btn btn-primary">洽詢早鳥贊助</a></p>
 </div>
 
 <div class="section-box">
-  <h2>贊助方案</h2>
-  <p>SQAI 2027 贊助方案內容仍在最終確認中。以下方案沿用先前架構，可能會有所調整。</p>
+  <span class="status-pill pill-draft">草案・尚未定案</span>
+  <h2>贊助方案（草案）</h2>
+  <p>SQAI 2027 的贊助權益與價格尚未定案。以下方案沿用先前的贊助架構，僅供參考；級別、價格及權益皆可能調整。早鳥贊助商將享有以 2027 最終定價為基準的折扣。</p>
 </div>
 
 <div class="tier-grid">
   <div class="tier-card tier-diamond">
     <h3>鑽石級</h3>
-    <div class="price">$10,000</div>
+    <div class="price">$10,000<span class="price-note">僅供參考</span></div>
     <ul>
       <li>所有素材首要 Logo 曝光</li>
       <li>峰會演講機會</li>
@@ -77,7 +85,7 @@ title: 贊助商
   </div>
   <div class="tier-card tier-platinum">
     <h3>白金級</h3>
-    <div class="price">$7,500</div>
+    <div class="price">$7,500<span class="price-note">僅供參考</span></div>
     <ul>
       <li>網站、議程及活動看板 Logo 曝光</li>
       <li>演講或座談機會</li>
@@ -88,7 +96,7 @@ title: 贊助商
   </div>
   <div class="tier-card tier-gold">
     <h3>金級</h3>
-    <div class="price">$5,000</div>
+    <div class="price">$5,000<span class="price-note">僅供參考</span></div>
     <ul>
       <li>網站及議程 Logo 曝光</li>
       <li>展位/線上攤位</li>
@@ -98,7 +106,7 @@ title: 贊助商
   </div>
   <div class="tier-card tier-silver">
     <h3>銀級</h3>
-    <div class="price">$2,500</div>
+    <div class="price">$2,500<span class="price-note">僅供參考</span></div>
     <ul>
       <li>網站及議程 Logo 曝光</li>
       <li>3 個免費報名名額</li>
@@ -107,7 +115,7 @@ title: 贊助商
   </div>
   <div class="tier-card tier-bronze">
     <h3>銅級</h3>
-    <div class="price">$1,000</div>
+    <div class="price">$1,000<span class="price-note">僅供參考</span></div>
     <ul>
       <li>網站 Logo 曝光</li>
       <li>1 個免費報名名額</li>

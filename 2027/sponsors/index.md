@@ -49,23 +49,31 @@ title: Sponsors
   margin-bottom: 2rem;
 }
 .section-box h2 { margin-top: 0; }
+.tier-card { border-style: dashed; }
+.price-note { display: block; font-size: 0.75rem; font-weight: 500; color: var(--bs-secondary-color); text-transform: uppercase; letter-spacing: .05em; margin-top: .15rem; }
+.status-pill { display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: .2rem .7rem; border-radius: 999px; margin-bottom: .75rem; }
+.pill-early { background: #0d9488; color: #fff; }
+.pill-draft { background: rgba(251,191,36,.15); color: #d97706; border: 1px solid #fbbf24; }
 </style>
 
 <div class="sponsor-callout">
   <h2>Now Seeking SQAI 2027 Sponsors</h2>
   <p>We are actively looking for sponsors across SQAI-A (Academic Conference), SQAI-B (Industry Expo), and SQAI-C (Capital Summit). Join us in advancing quantum AI research and connecting your organization with the global quantum computing community.</p>
-  <p><a href="mailto:info@sqai.org" class="btn btn-primary">Contact Us About Sponsorship</a></p>
+  <span class="status-pill pill-early">Early-Bird Discount</span>
+  <p><strong>Sponsorship packages for SQAI 2027 are still being finalized.</strong> Organizations that commit early will receive an early-bird discount off the final rates, and can help shape what their package includes.</p>
+  <p><a href="mailto:info@sqai.org?subject=SQAI%202027%20Early-Bird%20Sponsorship" class="btn btn-primary">Ask About Early-Bird Sponsorship</a></p>
 </div>
 
 <div class="section-box">
-  <h2>Sponsorship Tiers</h2>
-  <p>Sponsor benefits are currently being finalized for SQAI 2027. The tiers below reflect our previous structure and are subject to update.</p>
+  <span class="status-pill pill-draft">Preliminary &mdash; Not Final</span>
+  <h2>Sponsorship Tiers (Draft)</h2>
+  <p>Perks and pricing for SQAI 2027 have not been finalized. The tiers below are based on our previous sponsorship structure and are shown for reference only; tiers, prices, and benefits may change. Early-bird sponsors will receive a discount off the final 2027 rates.</p>
 </div>
 
 <div class="tier-grid">
   <div class="tier-card tier-diamond">
     <h3>Diamond</h3>
-    <div class="price">$10,000</div>
+    <div class="price">$10,000<span class="price-note">Reference only</span></div>
     <ul>
       <li>Premier logo placement on all materials</li>
       <li>Speaking opportunity at the summit</li>
@@ -77,7 +85,7 @@ title: Sponsors
   </div>
   <div class="tier-card tier-platinum">
     <h3>Platinum</h3>
-    <div class="price">$7,500</div>
+    <div class="price">$7,500<span class="price-note">Reference only</span></div>
     <ul>
       <li>Logo on website, program, and event signage</li>
       <li>Speaking or panel opportunity</li>
@@ -88,7 +96,7 @@ title: Sponsors
   </div>
   <div class="tier-card tier-gold">
     <h3>Gold</h3>
-    <div class="price">$5,000</div>
+    <div class="price">$5,000<span class="price-note">Reference only</span></div>
     <ul>
       <li>Logo on website and program</li>
       <li>Expo/virtual booth</li>
@@ -98,7 +106,7 @@ title: Sponsors
   </div>
   <div class="tier-card tier-silver">
     <h3>Silver</h3>
-    <div class="price">$2,500</div>
+    <div class="price">$2,500<span class="price-note">Reference only</span></div>
     <ul>
       <li>Logo on website and program</li>
       <li>3 complimentary registrations</li>
@@ -107,7 +115,7 @@ title: Sponsors
   </div>
   <div class="tier-card tier-bronze">
     <h3>Bronze</h3>
-    <div class="price">$1,000</div>
+    <div class="price">$1,000<span class="price-note">Reference only</span></div>
     <ul>
       <li>Logo on website</li>
       <li>1 complimentary registration</li>

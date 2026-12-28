@@ -120,7 +120,7 @@ a.org-card:hover .org-card-link { text-decoration: underline; }
     <div class="org-card-logo">+</div>
     <div class="org-card-name">Become Our First Sponsor</div>
     <div class="org-card-role">Diamond · Platinum · Gold · Silver · Bronze</div>
-    <p class="org-card-desc">Put your brand in front of researchers, founders, and investors in quantum and AI across Taipei and Washington, DC. <span class="org-card-link">See sponsorship options &rarr;</span></p>
+    <p class="org-card-desc">Put your brand in front of researchers, founders, and investors in quantum and AI across Taipei and Washington, DC. Early-bird discounts available. <span class="org-card-link">See sponsorship options &rarr;</span></p>
   </a>
 </div>
 

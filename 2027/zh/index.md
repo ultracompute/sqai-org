@@ -121,7 +121,7 @@ a.org-card:hover .org-card-link { text-decoration: underline; }
     <div class="org-card-logo">+</div>
     <div class="org-card-name">成為首位贊助夥伴</div>
     <div class="org-card-role">鑽石級 · 白金級 · 金級 · 銀級 · 銅級</div>
-    <p class="org-card-desc">在臺北與華盛頓特區，向量子與 AI 領域的研究者、創業家與投資人展現您的品牌。<span class="org-card-link">查看贊助方案 &rarr;</span></p>
+    <p class="org-card-desc">在臺北與華盛頓特區，向量子與 AI 領域的研究者、創業家與投資人展現您的品牌。早鳥贊助享優惠。<span class="org-card-link">查看贊助方案 &rarr;</span></p>
   </a>
 </div>
 
