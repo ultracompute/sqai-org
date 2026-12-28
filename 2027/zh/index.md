@@ -80,6 +80,9 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
 .org-card-name { font-size: 1.05rem; font-weight: 600; margin: 0 0 .25rem; text-align: center; }
 .org-card-role { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: #0d9488; text-align: center; margin-bottom: .6rem; font-weight: 600; }
 .org-card-desc { font-size: .85rem; line-height: 1.5; color: var(--bs-secondary-color); margin: 0; }
+.org-card-cta { border-style: dashed; border-width: 2px; border-color: #0d9488; background: rgba(13,148,136,.06); justify-content: center; text-align: center; }
+.org-card-cta .org-card-logo { font-size: 2.6rem; font-weight: 300; color: #0d9488; height: 64px; margin-bottom: .4rem; }
+.org-card-cta .org-card-desc { text-align: center; }
 </style>
 
 <div class="org-grid">
@@ -106,6 +109,17 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
     <div class="org-card-name">QISCA</div>
     <div class="org-card-role">主辦單位</div>
     <p class="org-card-desc">QISCA（Quantum Information Science Club Association，量子資訊科學社團聯盟）是由南韓各地學生自主經營的量子社團所組成的全國性網絡，成員遍及首爾大學、KAIST、高麗大學、延世大學、DGIST 及慶熙大學等校。</p>
+  </a>
+</div>
+
+## 贊助單位
+
+<div class="org-grid">
+  <a class="org-card org-card-cta" href="{{ site.baseurl }}/zh/sponsors/">
+    <div class="org-card-logo">+</div>
+    <div class="org-card-name">成為首位贊助夥伴</div>
+    <div class="org-card-role">鑽石級 · 白金級 · 金級 · 銀級 · 銅級</div>
+    <p class="org-card-desc">在臺北與華盛頓特區，向量子與 AI 領域的研究者、創業家與投資人展現您的品牌。查看贊助方案 &rarr;</p>
   </a>
 </div>
 
