@@ -123,6 +123,12 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
     <div class="org-card-role">Promotional Partner</div>
     <p class="org-card-desc">NTU European Student Association (NTU ESA, 台大歐洲同學會) is a student association connecting NTU's European student community. NTU ESA joins SQAI 2027 as a Promotional Partner.</p>
   </a>
+  <a class="org-card" href="https://www.facebook.com/dsdaily.tw/" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/dsdaily.jpg" alt="DSDaily" style="max-height: 88px; border-radius: 10px;" /></div>
+    <div class="org-card-name">DSDaily</div>
+    <div class="org-card-role">Promotional Partner</div>
+    <p class="org-card-desc">DSDaily (資料科學家的工作日常) is a tech community run by Wei-Yuan Chang (維元) that shares data science trends, discusses web development, explores tech careers and side projects, and runs technical training for its community. DSDaily joins SQAI 2027 as a Promotional Partner.</p>
+  </a>
 </div>
 
 ---

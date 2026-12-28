@@ -124,4 +124,10 @@ a.org-card:hover { transform: translateY(-3px); border-color: #0d9488; box-shado
     <div class="org-card-role">宣傳合作夥伴</div>
     <p class="org-card-desc">台大歐洲同學會（NTU European Student Association，NTU ESA）是連結臺大歐洲學生社群的學生組織。NTU ESA 為 SQAI 2027 的宣傳合作夥伴。</p>
   </a>
+  <a class="org-card" href="https://www.facebook.com/dsdaily.tw/" target="_blank" rel="noopener">
+    <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/dsdaily.jpg" alt="DSDaily" style="max-height: 88px; border-radius: 10px;" /></div>
+    <div class="org-card-name">資料科學家的工作日常</div>
+    <div class="org-card-role">宣傳合作夥伴</div>
+    <p class="org-card-desc">資料科學家的工作日常（DSDaily）由維元（Wei-Yuan Chang）經營，分享資料科學領域趨勢、交流網頁開發技術、探索科技職涯與斜槓人生，並持續投入技術培訓與社群經營。DSDaily 為 SQAI 2027 的宣傳合作夥伴。</p>
+  </a>
 </div>
