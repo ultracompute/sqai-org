@@ -57,11 +57,15 @@ SQAI 2027 圍繞量子 AI 領域需要連結的三個群體而規劃：
 SQAI 於 2021 年創立，是全球首個專注於量子 AI 的學術會議。我們的目標是將這個峰會發展為持久的國際機構——我們計劃將此峰會持續舉辦至 2030 年代及以後。
 
 <div style="display:flex; flex-wrap:wrap; gap:1rem; margin: 1.5rem 0 0.5rem;">
-  <figure style="flex: 1 1 240px; margin: 0;">
+  <figure style="flex: 1 1 200px; margin: 0;">
+    <img src="{{ site.baseurl }}/assets/images/sqai2023-committee.jpg" alt="SQAI 2023 委員會合影" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
+    <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2023 委員會於國立臺灣大學合影，包括 TAIA Joannie Hsieh、TAIA Jeff Peng、NTUAI 社長 Steven Lu，以及 SQAI 創辦人 Austin Hua</em></figcaption>
+  </figure>
+  <figure style="flex: 1 1 200px; margin: 0;">
     <img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 委員會成員與講者" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
     <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2026 委員會成員與講者</em></figcaption>
   </figure>
-  <figure style="flex: 1 1 240px; margin: 0;">
+  <figure style="flex: 1 1 200px; margin: 0;">
     <img src="{{ site.baseurl }}/assets/images/sqai2026-registration.jpg" alt="SQAI 2026 報到現場，攝於臺大國家理論科學研究中心（NCTS）" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
     <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2026 報到現場，攝於臺大國家理論科學研究中心（NCTS）</em></figcaption>
   </figure>

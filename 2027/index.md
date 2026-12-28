@@ -56,11 +56,15 @@ SQAI 2027 is structured around three audiences that quantum AI needs to bring to
 SQAI was founded in 2021 as the world's first academic conference dedicated to quantum AI. Our aim is to keep growing this summit into a lasting international institution — one we intend to keep hosting well into the 2030s and beyond.
 
 <div style="display:flex; flex-wrap:wrap; gap:1rem; margin: 1.5rem 0 0.5rem;">
-  <figure style="flex: 1 1 240px; margin: 0;">
+  <figure style="flex: 1 1 200px; margin: 0;">
+    <img src="{{ site.baseurl }}/assets/images/sqai2023-committee.jpg" alt="SQAI 2023 Committee" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
+    <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2023 Committee at National Taiwan University — including TAIA Joannie Hsieh, TAIA Jeff Peng, NTUAI President Steven Lu, and SQAI founder Austin Hua</em></figcaption>
+  </figure>
+  <figure style="flex: 1 1 200px; margin: 0;">
     <img src="{{ site.baseurl }}/assets/images/committee-banner.jpg" alt="SQAI 2026 committee and speakers" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
     <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2026 committee and speakers</em></figcaption>
   </figure>
-  <figure style="flex: 1 1 240px; margin: 0;">
+  <figure style="flex: 1 1 200px; margin: 0;">
     <img src="{{ site.baseurl }}/assets/images/sqai2026-registration.jpg" alt="SQAI 2026 registration at NTU's National Center for Theoretical Sciences (NCTS)" class="rounded" style="display:block; width:100%; height:auto;" loading="lazy" />
     <figcaption style="color:#94a3b8; font-size:0.85rem; text-align:center; margin-top:0.4rem;"><em>SQAI 2026 registration at NTU's National Center for Theoretical Sciences (NCTS)</em></figcaption>
   </figure>
