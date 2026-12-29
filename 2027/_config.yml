@@ -1,7 +1,7 @@
 title: "SQAI 2027"
 preposition: "at"
 description: >-
-  4th International Summit on Quantum and Artificial Intelligence — July 20 (Taipei) & July 27 (Washington, DC area), 2027 (tentative). Three tracks in one summit: SQAI-A (Academic Conference), SQAI-B (Business Expo), and SQAI-C (Capital Summit). SQAI-A at National Taiwan University; SQAI-B and SQAI-C in the Washington, DC area.
+  4th International Summit on Quantum and AI · July 20 Taipei (Academic Conference) & July 27 Washington, DC area (Business Expo + Capital Summit), 2027.
 
 baseurl: "/2027"
 url: "https://sqai.org"
@@ -66,3 +66,10 @@ conference:
 
   pwa:
     enable: false
+
+# Link-preview image (og:image / twitter:card) for every page
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-card.png
