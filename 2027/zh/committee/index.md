@@ -361,6 +361,10 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
 .roles-details[open] > summary::after { content: "收合 ▴"; background: rgba(94,234,212,.15); color: #5eead4; border: 1px solid rgba(94,234,212,.4); }
 .roles-details[open] > summary { border-bottom: 1px solid rgba(129,140,248,.2); border-radius: 12px 12px 0 0; }
 .roles-title { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
+/* Clear separation between committee sections */
+.committee-container + .committee-container { margin-top: 3.5rem; padding-top: 3rem; position: relative; }
+.committee-container + .committee-container::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, rgba(129,140,248,0) 0%, rgba(129,140,248,.55) 20%, rgba(94,234,212,.55) 80%, rgba(94,234,212,0) 100%); }
+.committee-header { padding-bottom: .5rem; border-bottom: 1px solid rgba(129,140,248,.25); }
 </style>
 
 # 委員會
