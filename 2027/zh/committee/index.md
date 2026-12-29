@@ -444,7 +444,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">法利華納?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">法利華納</a></h3>
         <div class="member-title">財務主席</div>
         <div class="member-affiliation">政府承包商</div>
       </div>
@@ -468,14 +468,14 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
-        <h3 class="member-name">Rachel Jones?</h3>
+        <h3 class="member-name">Rachel Jones</h3>
         <div class="member-title">宣傳主席</div>
       </div>
     </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/haocheng.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan</a></h3>
         <div class="member-title">社群媒體主席</div>
         <div class="member-affiliation">NTUQC 公關長</div>
       </div>

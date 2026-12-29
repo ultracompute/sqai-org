@@ -500,7 +500,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">Farley Warner?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">Farley Warner</a></h3>
         <div class="member-title">Finance Chair</div>
         <div class="member-affiliation">Government Contractor</div>
       </div>
@@ -524,14 +524,14 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
-        <h3 class="member-name">Rachel Jones?</h3>
+        <h3 class="member-name">Rachel Jones</h3>
         <div class="member-title">Publicity Chair</div>
       </div>
     </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/haocheng.jpg')"></div>
       <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan?</a></h3>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/haocheng-kan-b59b3b92/" target="_blank">Haocheng Kan</a></h3>
         <div class="member-title">Social Media Chair</div>
         <div class="member-affiliation">NTUQC PR Chair</div>
       </div>
