@@ -340,8 +340,16 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
-        <div class="member-title">技術議程主席</div>
+        <div class="member-title">技術議程共同主席</div>
         <div class="member-affiliation">中原大學（CYCU）博士</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/chichuanhwang.jpeg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://researchoutput.ncku.edu.tw/en/persons/chi-chuan-hwang" target="_blank">黃吉川</a></h3>
+        <div class="member-title">技術議程共同主席</div>
+        <div class="member-affiliation">成大工學院教授</div>
       </div>
     </div>
     <div class="member-card">
@@ -515,8 +523,16 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
-        <div class="member-title">技術議程主席</div>
+        <div class="member-title">技術議程共同主席</div>
         <div class="member-affiliation">中原大學（CYCU）博士</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/chichuanhwang.jpeg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://researchoutput.ncku.edu.tw/en/persons/chi-chuan-hwang" target="_blank">黃吉川</a></h3>
+        <div class="member-title">技術議程共同主席</div>
+        <div class="member-affiliation">成大工學院教授</div>
       </div>
     </div>
     <div class="member-card">
@@ -605,7 +621,7 @@ title: "委員會"
   <div class="committee-role-card" style="margin-top: 2rem;">
     <div class="role-descriptions">
       <div class="role-item">
-        <h4>技術議程主席</h4>
+        <h4>技術議程共同主席</h4>
         <p>領導整個審稿流程與學術議程規劃，監督領域主席並確保審查品質。</p>
       </div>
       <div class="role-item">

@@ -396,8 +396,16 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
-        <div class="member-title">TPC Chair</div>
+        <div class="member-title">TPC Co-Chair</div>
         <div class="member-affiliation">PhD, Chung Yuan Christian University (CYCU)</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/chichuanhwang.jpeg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://researchoutput.ncku.edu.tw/en/persons/chi-chuan-hwang" target="_blank">Chi-Chuan Hwang</a></h3>
+        <div class="member-title">TPC Co-Chair</div>
+        <div class="member-affiliation">NCKU ES Professor</div>
       </div>
     </div>
     <div class="member-card">
@@ -571,8 +579,16 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/clprioflorido/" target="_blank">Christian Lian Paulo Rioflorido</a></h3>
-        <div class="member-title">TPC Chair</div>
+        <div class="member-title">TPC Co-Chair</div>
         <div class="member-affiliation">PhD, Chung Yuan Christian University (CYCU)</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/chichuanhwang.jpeg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://researchoutput.ncku.edu.tw/en/persons/chi-chuan-hwang" target="_blank">Chi-Chuan Hwang</a></h3>
+        <div class="member-title">TPC Co-Chair</div>
+        <div class="member-affiliation">NCKU ES Professor</div>
       </div>
     </div>
     <div class="member-card">
@@ -661,7 +677,7 @@ title: "Committees"
   <div class="committee-role-card" style="margin-top: 2rem;">
     <div class="role-descriptions">
       <div class="role-item">
-        <h4>TPC Chair</h4>
+        <h4>TPC Co-Chairs</h4>
         <p>Leads the entire review process and scientific program development, overseeing area chairs and ensuring review quality.</p>
       </div>
       <div class="role-item">
