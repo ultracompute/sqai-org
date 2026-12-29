@@ -526,6 +526,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
       <div class="member-info">
         <h3 class="member-name">Rachel Jones</h3>
         <div class="member-title">Publicity Chair</div>
+        <div class="member-affiliation">Startup Co-Founder</div>
       </div>
     </div>
     <div class="member-card">

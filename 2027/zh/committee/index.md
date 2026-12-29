@@ -470,6 +470,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
       <div class="member-info">
         <h3 class="member-name">Rachel Jones</h3>
         <div class="member-title">宣傳主席</div>
+        <div class="member-affiliation">新創共同創辦人</div>
       </div>
     </div>
     <div class="member-card">
