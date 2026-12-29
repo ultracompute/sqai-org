@@ -2,7 +2,7 @@
 layout: home
 hero_description: >-
   <strong>4th International Summit on Quantum and Artificial Intelligence</strong> — July 20 (Taipei) &amp; July 27 (Washington, DC area), 2027 (tentative).<br>
-  Three tracks in one summit: SQAI-<strong>A</strong> (<strong>A</strong>cademic Conference), SQAI-<strong>B</strong> (Industry Expo), and SQAI-<strong>C</strong> (<strong>C</strong>apital Summit).<br>
+  Three tracks in one summit: SQAI-<strong>A</strong> (<strong>A</strong>cademic Conference), SQAI-<strong>B</strong> (<strong>B</strong>usiness Expo), and SQAI-<strong>C</strong> (<strong>C</strong>apital Summit).<br>
   SQAI-A at National Taiwan University; SQAI-B and SQAI-C in the Washington, DC area.
 title: "Summit on Quantum AI"
 header:
@@ -21,7 +21,7 @@ The **International Summit on Quantum and Artificial Intelligence (SQAI)** 2027 
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;"><strong>A</strong>cademic Conference — peer-reviewed research, National Taiwan University, Taipei, July 20, 2027</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;">Industry Expo — companies, startups, and demos, Washington, DC area, July 27, 2027</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;"><strong>B</strong>usiness Expo — companies, startups, and demos, Washington, DC area, July 27, 2027</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-C</strong></td><td style="padding: 0.3rem 0;"><strong>C</strong>apital Summit — government, policy, and investment, Washington, DC area, July 27, 2027</td></tr>
 </table>
 
@@ -50,7 +50,7 @@ The **International Summit on Quantum and Artificial Intelligence (SQAI)** 2027 
 SQAI 2027 is structured around three audiences that quantum AI needs to bring together:
 
 - **SQAI-A: Research & Technology** — researchers, papers, peer review, technical talks.
-- **SQAI-B: Industry & Innovation Expo** — where quantum AI meets the market: companies, startups, demos, partnerships.
+- **SQAI-B: Business & Innovation Expo** — where quantum AI meets the market: companies, startups, demos, partnerships.
 - **SQAI-C: Capital & Policy Summit** — where quantum AI meets capital, government, and national strategy, held in the Washington, DC area.
 
 ---

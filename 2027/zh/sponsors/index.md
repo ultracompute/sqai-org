@@ -58,7 +58,7 @@ title: 贊助商
 
 <div class="sponsor-callout">
   <h2>SQAI 2027 現正招募贊助商</h2>
-  <p>我們正積極為 SQAI-A（學術會議）、SQAI-B（產業博覽會）及 SQAI-C（資本高峰會）招募贊助商。歡迎加入我們，共同推動量子 AI 研究，並連結全球量子計算社群。</p>
+  <p>我們正積極為 SQAI-A（學術會議）、SQAI-B（商業博覽會）及 SQAI-C（資本高峰會）招募贊助商。歡迎加入我們，共同推動量子 AI 研究，並連結全球量子計算社群。</p>
   <span class="status-pill pill-early">早鳥優惠</span>
   <p><strong>SQAI 2027 贊助方案仍在規劃中。</strong>提早確定贊助的單位將享有早鳥折扣（以最終定價為基準），並可參與規劃其贊助方案內容。</p>
   <p><a href="mailto:info@sqai.org?subject=SQAI%202027%20Early-Bird%20Sponsorship" class="btn btn-primary">洽詢早鳥贊助</a></p>

@@ -36,7 +36,7 @@ title: 議程
 </div>
 
 <div class="track-section">
-  <h2>SQAI-B — 產業與創新博覽會</h2>
+  <h2>SQAI-B — 商業博覽會</h2>
   <div class="track-meta">
     <span><i class="bi bi-calendar3"></i>2027 年 7 月 27 日</span>
     <span><i class="bi bi-geo-alt"></i>華盛頓特區地區</span>

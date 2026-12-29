@@ -36,7 +36,7 @@ title: Program
 </div>
 
 <div class="track-section">
-  <h2>SQAI-B — Industry &amp; Innovation Expo</h2>
+  <h2>SQAI-B — Business Expo</h2>
   <div class="track-meta">
     <span><i class="bi bi-calendar3"></i>July 27, 2027</span>
     <span><i class="bi bi-geo-alt"></i>Washington, DC area</span>

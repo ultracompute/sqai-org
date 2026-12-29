@@ -1,8 +1,8 @@
 ---
 layout: home
 title: "量子 AI 峰會"
-description: "第四屆量子與人工智慧國際峰會 — 2027 年 7 月 20 日（台北）及 7 月 27 日（華盛頓特區地區）（暫定）。 一個峰會，三大軌道：SQAI-A（學術會議）、SQAI-B（產業博覽會）、SQAI-C（資本高峰會）。 SQAI-A 於國立臺灣大學舉辦；SQAI-B 與 SQAI-C 於華盛頓特區地區舉辦。"
-hero_description: "<strong>第四屆量子與人工智慧國際峰會</strong> — 2027 年 7 月 20 日（台北）及 7 月 27 日（華盛頓特區地區）（暫定）。<br>一個峰會，三大軌道：SQAI-<strong>A</strong>（學術會議）、SQAI-<strong>B</strong>（產業博覽會）、SQAI-<strong>C</strong>（資本高峰會）。<br>SQAI-A 於國立臺灣大學舉辦；SQAI-B 與 SQAI-C 於華盛頓特區地區舉辦。"
+description: "第四屆量子與人工智慧國際峰會 — 2027 年 7 月 20 日（台北）及 7 月 27 日（華盛頓特區地區）（暫定）。 一個峰會，三大軌道：SQAI-A（學術會議）、SQAI-B（商業博覽會）、SQAI-C（資本高峰會）。 SQAI-A 於國立臺灣大學舉辦；SQAI-B 與 SQAI-C 於華盛頓特區地區舉辦。"
+hero_description: "<strong>第四屆量子與人工智慧國際峰會</strong> — 2027 年 7 月 20 日（台北）及 7 月 27 日（華盛頓特區地區）（暫定）。<br>一個峰會，三大軌道：SQAI-<strong>A</strong>（學術會議）、SQAI-<strong>B</strong>（商業博覽會）、SQAI-<strong>C</strong>（資本高峰會）。<br>SQAI-A 於國立臺灣大學舉辦；SQAI-B 與 SQAI-C 於華盛頓特區地區舉辦。"
 header:
   img: "sqai-logo.png"
   img_dark: "sqai-logo.png"
@@ -19,7 +19,7 @@ links:
 
 <table style="border-collapse:collapse; margin: 0.5rem 0;">
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-A</strong></td><td style="padding: 0.3rem 0;">學術會議 — 同行評審研究，台北國立臺灣大學，2027 年 7 月 20 日</td></tr>
-  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;">產業博覽會 — 企業、新創與展示，華盛頓特區地區，2027 年 7 月 27 日</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-B</strong></td><td style="padding: 0.3rem 0;">商業博覽會 — 企業、新創與展示，華盛頓特區地區，2027 年 7 月 27 日</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap; vertical-align:top;"><strong>SQAI-C</strong></td><td style="padding: 0.3rem 0;">資本高峰會 — 政府、政策與投資，華盛頓特區地區，2027 年 7 月 27 日</td></tr>
 </table>
 
@@ -48,7 +48,7 @@ links:
 SQAI 2027 圍繞量子 AI 領域需要連結的三個群體而規劃：
 
 - **SQAI-A：研究與技術** — 研究者、論文、同行評審、技術演講。
-- **SQAI-B：產業與創新博覽會** — 量子 AI 與市場的交會點：企業、新創、展示、合作夥伴。
+- **SQAI-B：商業與創新博覽會** — 量子 AI 與市場的交會點：企業、新創、展示、合作夥伴。
 - **SQAI-C：資本與政策高峰會** — 量子 AI 與資本、政府及國家戰略的交會點，於華盛頓特區地區舉行。
 
 ---

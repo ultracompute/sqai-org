@@ -58,7 +58,7 @@ title: Sponsors
 
 <div class="sponsor-callout">
   <h2>Now Seeking SQAI 2027 Sponsors</h2>
-  <p>We are actively looking for sponsors across SQAI-A (Academic Conference), SQAI-B (Industry Expo), and SQAI-C (Capital Summit). Join us in advancing quantum AI research and connecting your organization with the global quantum computing community.</p>
+  <p>We are actively looking for sponsors across SQAI-A (Academic Conference), SQAI-B (Business Expo), and SQAI-C (Capital Summit). Join us in advancing quantum AI research and connecting your organization with the global quantum computing community.</p>
   <span class="status-pill pill-early">Early-Bird Discount</span>
   <p><strong>Sponsorship packages for SQAI 2027 are still being finalized.</strong> Organizations that commit early will receive an early-bird discount off the final rates, and can help shape what their package includes.</p>
   <p><a href="mailto:info@sqai.org?subject=SQAI%202027%20Early-Bird%20Sponsorship" class="btn btn-primary">Ask About Early-Bird Sponsorship</a></p>
