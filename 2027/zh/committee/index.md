@@ -322,6 +322,25 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
 .roles-list dt { font-weight: 600; color: #c7d2fe; padding-right: 1rem; }
 .roles-list dd { color: #cbd5e1; font-size: .92rem; }
 @media (max-width: 640px) { .roles-list { grid-template-columns: 1fr; } .roles-list dd { border-top: 0; padding-top: 0; } }
+/* Join section: open roles + full role guide */
+.join-lead { text-align: center; max-width: 760px; margin: 0 auto 1.25rem; color: #cbd5e1; }
+.join-benefits { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem .75rem; margin-bottom: 2rem; }
+.join-benefits span { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .85rem; border-radius: 999px; background: rgba(129,140,248,.1); border: 1px solid rgba(129,140,248,.25); color: #c7d2fe; font-size: .88rem; }
+.join-benefits i { color: #5eead4; }
+.join-subhead { font-size: 1.15rem; color: #a5b4fc; margin: 0 0 .85rem; text-align: center; }
+.join-open { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 1.5rem; }
+.join-open .join-card { flex: 0 1 300px; }
+.join-card { position: relative; display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem; border-radius: 10px; background: rgba(13,148,136,.08); border: 1px solid rgba(94,234,212,.3); transition: transform .2s, border-color .2s, box-shadow .2s; }
+.join-card:hover { transform: translateY(-3px); border-color: #5eead4; box-shadow: 0 8px 20px rgba(13,148,136,.2); }
+.join-team { align-self: flex-start; font-size: .7rem; font-weight: 700; letter-spacing: .06em; padding: .15rem .5rem; border-radius: 4px; background: #4f46e5; color: #fff; }
+.join-role { font-weight: 600; color: #e0e7ff; }
+.join-desc { font-size: .85rem; color: #94a3b8; flex: 1; }
+.join-apply { font-size: .88rem; font-weight: 600; color: #5eead4 !important; text-decoration: none; }
+.join-apply::after { content: ""; position: absolute; inset: 0; }
+.join-card:hover .join-apply { text-decoration: underline; }
+.join-cta { text-align: center; margin: .5rem 0 1.75rem; color: #94a3b8; }
+.join-cta a.btn { margin-left: .5rem; }
+.role-open { display: inline-block; margin-left: .5rem; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: .1rem .45rem; border-radius: 4px; background: rgba(94,234,212,.15); color: #5eead4; border: 1px solid rgba(94,234,212,.4); vertical-align: middle; }
 </style>
 
 # 委員會
@@ -340,7 +359,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <a href="#steering-committee" class="quick-nav-link">指導委員會</a>
   </div>
   <div class="info-nav">
-    <a href="#roles" class="quick-nav-link">職位介紹</a>
     <a href="#contribute" class="quick-nav-link">加入我們</a>
   </div>
 </div>
@@ -532,16 +550,35 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   </div>
 </div>
 
-<div id="roles" class="committee-container">
-  <details class="roles-details">
-    <summary>職位介紹 <span class="roles-hint">各委員會職位的職責說明</span></summary>
+<div id="contribute" class="committee-container committee-contribute-section">
+  <h2 class="contribute-header">加入我們的委員會</h2>
+  <p class="join-lead">SQAI 由來自研究、產業及學生社群的志工共同打造。無論您的專長是技術審查、活動統籌、公關傳播還是策略規劃，SQAI 2027 團隊都有適合您的位置。</p>
+  <div class="join-benefits">
+    <span><i class="bi bi-people"></i>與量子 AI 領域的頂尖研究人員及專業人士建立連結</span>
+    <span><i class="bi bi-compass"></i>引領新興領域的發展</span>
+    <span><i class="bi bi-mortarboard"></i>累積學術會議籌辦經驗</span>
+    <span><i class="bi bi-lightning-charge"></i>站在量子計算與 AI 融合的最前沿</span>
+  </div>
+
+  <h3 class="join-subhead">現正招募</h3>
+  <div class="join-open">
+    <div class="join-card"><span class="join-team">OC</span><span class="join-role">出版主席</span><span class="join-desc">監督大會論文集及錄取論文的準備、排版與發布事宜。</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20%E5%87%BA%E7%89%88%E4%B8%BB%E5%B8%AD">立即申請 →</a></div>
+    <div class="join-card"><span class="join-team">OC</span><span class="join-role">志工主席</span><span class="join-desc">招募、培訓並協調志工團隊，確保活動順利進行。</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20%E5%BF%97%E5%B7%A5%E4%B8%BB%E5%B8%AD">立即申請 →</a></div>
+    <div class="join-card"><span class="join-team">TPC</span><span class="join-role">領域主席</span><span class="join-desc">負責特定技術領域的審稿監督工作。</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20%E9%A0%98%E5%9F%9F%E4%B8%BB%E5%B8%AD">立即申請 →</a></div>
+    <div class="join-card"><span class="join-team">TPC</span><span class="join-role">技術委員（審稿人）</span><span class="join-desc">評審投稿論文，提供詳細審稿意見，貢獻大會的學術品質。</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20%E6%8A%80%E8%A1%93%E5%A7%94%E5%93%A1%EF%BC%88%E5%AF%A9%E7%A8%BF%E4%BA%BA%EF%BC%89">立即申請 →</a></div>
+    <div class="join-card"><span class="join-team">SC</span><span class="join-role">指導委員</span><span class="join-desc">引領 SQAI 系列大會的長遠方向與延續性。</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20%E6%8C%87%E5%B0%8E%E5%A7%94%E5%93%A1">立即申請 →</a></div>
+  </div>
+  <p class="join-cta">想擔任未列出的職位，或有任何疑問？ <a href="mailto:info@sqai.org" class="btn btn-outline-info btn-sm">來信 info@sqai.org</a></p>
+
+  <details id="roles" class="roles-details">
+    <summary>所有委員會職位 <span class="roles-hint">各職位的職責說明</span></summary>
     <div class="roles-body">
       <h3 class="roles-group">籌備委員會（OC）</h3>
       <p class="roles-intro"><strong>籌備委員會</strong>負責大會整體的規劃與執行，包括後勤協調、贊助管理、宣傳推廣、平台支援及現場活動統籌。</p>
       <dl class="roles-list">
         <dt>總主席</dt><dd>提供整體領導，設定大會願景，協調所有委員會，並擔任 SQAI 對外的主要代表。</dd>
         <dt>議程主席</dt><dd>規劃大會整體議程，統籌各軌的場次、講者與時程安排。</dd>
-        <dt>出版主席</dt><dd>監督大會論文集及錄取論文的準備、排版與發布事宜。</dd>
+        <dt>出版主席<span class="role-open">招募中</span></dt><dd>監督大會論文集及錄取論文的準備、排版與發布事宜。</dd>
         <dt>贊助共同主席</dt><dd>制定並執行爭取財務支持的策略，建立贊助套餐並維繫潛在贊助商關係。</dd>
         <dt>財務主席</dt><dd>監管大會預算、財務規劃及費用管理。</dd>
         <dt>座談主席</dt><dd>策劃並主持座談會，匯集研究、產業與政策領域的講者。</dd>
@@ -550,57 +587,18 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <dt>社群媒體主席</dt><dd>經營大會社群媒體，發布公告、精彩回顧與即時報導。</dd>
         <dt>多媒體主席</dt><dd>負責活動前、中、後的攝影、影像及視覺內容。</dd>
         <dt>後勤共同主席</dt><dd>協調台灣與美國兩地的所有運營事務，包括場地安排、視聽設備及現場管理。</dd>
-        <dt>志工主席</dt><dd>招募、培訓並協調志工團隊，確保活動順利進行。</dd>
+        <dt>志工主席<span class="role-open">招募中</span></dt><dd>招募、培訓並協調志工團隊，確保活動順利進行。</dd>
       </dl>
       <h3 class="roles-group">技術議程委員會（TPC）</h3>
       <dl class="roles-list">
         <dt>技術議程共同主席</dt><dd>領導整個審稿流程與學術議程規劃，監督領域主席並確保審查品質。</dd>
-        <dt>領域主席</dt><dd>負責特定技術領域的審稿監督工作。</dd>
-        <dt>技術委員</dt><dd>評審投稿論文，提供詳細審稿意見，貢獻大會的學術品質。</dd>
+        <dt>領域主席<span class="role-open">招募中</span></dt><dd>負責特定技術領域的審稿監督工作。</dd>
+        <dt>技術委員<span class="role-open">招募中</span></dt><dd>評審投稿論文，提供詳細審稿意見，貢獻大會的學術品質。</dd>
+      </dl>
+      <h3 class="roles-group">指導委員會（SC）</h3>
+      <dl class="roles-list">
+        <dt>指導委員<span class="role-open">招募中</span></dt><dd>引領 SQAI 系列大會的長遠方向與延續性。</dd>
       </dl>
     </div>
   </details>
-</div>
-
-<div id="contribute" class="committee-container committee-contribute-section">
-  <h2 class="contribute-header">加入我們的委員會</h2>
-  <div class="contribute-content">
-    <div class="contribute-text">
-      <p>我們正積極招募各委員會的熱忱志工。加入 SQAI，您將能：</p>
-      <ul>
-        <li>與量子 AI 領域的頂尖研究人員及業界專業人士建立連結</li>
-        <li>引領這個新興且深具變革潛力的領域發展方向</li>
-        <li>累積學術會議籌辦的寶貴經驗</li>
-        <li>站在量子計算與 AI 融合的最前沿</li>
-      </ul>
-      <p>無論您的專長是技術審查、活動統籌、公關傳播還是策略規劃，SQAI 2027 都有適合您的重要職位。</p>
-      <p>我們也正在組建<strong>指導委員會</strong>——負責引領 SQAI 系列大會的長遠方向與延續性。如有興趣加入，歡迎來信聯繫。</p>
-      <p class="contribute-action">歡迎來信聯繫：<a href="mailto:info@sqai.org" class="contribute-email">info@sqai.org</a></p>
-    </div>
-    <div class="contribute-highlight">
-      <h3>開放職位</h3>
-      <div class="open-positions">
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">出版主席</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">志工主席</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">TPC</span>
-          <span class="position-role">多個領域主席</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">TPC</span>
-          <span class="position-role">技術委員（審稿人）</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">SC</span>
-          <span class="position-role">指導委員</span>
-        </div>
-      </div>
-    </div>
-  </div>
 </div>

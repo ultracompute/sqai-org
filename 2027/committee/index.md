@@ -378,6 +378,25 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
 .roles-list dt { font-weight: 600; color: #c7d2fe; padding-right: 1rem; }
 .roles-list dd { color: #cbd5e1; font-size: .92rem; }
 @media (max-width: 640px) { .roles-list { grid-template-columns: 1fr; } .roles-list dd { border-top: 0; padding-top: 0; } }
+/* Join section: open roles + full role guide */
+.join-lead { text-align: center; max-width: 760px; margin: 0 auto 1.25rem; color: #cbd5e1; }
+.join-benefits { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem .75rem; margin-bottom: 2rem; }
+.join-benefits span { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .85rem; border-radius: 999px; background: rgba(129,140,248,.1); border: 1px solid rgba(129,140,248,.25); color: #c7d2fe; font-size: .88rem; }
+.join-benefits i { color: #5eead4; }
+.join-subhead { font-size: 1.15rem; color: #a5b4fc; margin: 0 0 .85rem; text-align: center; }
+.join-open { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 1.5rem; }
+.join-open .join-card { flex: 0 1 300px; }
+.join-card { position: relative; display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem; border-radius: 10px; background: rgba(13,148,136,.08); border: 1px solid rgba(94,234,212,.3); transition: transform .2s, border-color .2s, box-shadow .2s; }
+.join-card:hover { transform: translateY(-3px); border-color: #5eead4; box-shadow: 0 8px 20px rgba(13,148,136,.2); }
+.join-team { align-self: flex-start; font-size: .7rem; font-weight: 700; letter-spacing: .06em; padding: .15rem .5rem; border-radius: 4px; background: #4f46e5; color: #fff; }
+.join-role { font-weight: 600; color: #e0e7ff; }
+.join-desc { font-size: .85rem; color: #94a3b8; flex: 1; }
+.join-apply { font-size: .88rem; font-weight: 600; color: #5eead4 !important; text-decoration: none; }
+.join-apply::after { content: ""; position: absolute; inset: 0; }
+.join-card:hover .join-apply { text-decoration: underline; }
+.join-cta { text-align: center; margin: .5rem 0 1.75rem; color: #94a3b8; }
+.join-cta a.btn { margin-left: .5rem; }
+.role-open { display: inline-block; margin-left: .5rem; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: .1rem .45rem; border-radius: 4px; background: rgba(94,234,212,.15); color: #5eead4; border: 1px solid rgba(94,234,212,.4); vertical-align: middle; }
 </style>
 
 # Committees
@@ -396,7 +415,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <a href="#steering-committee" class="quick-nav-link">Steering Committee</a>
   </div>
   <div class="info-nav">
-    <a href="#roles" class="quick-nav-link">About the Roles</a>
     <a href="#contribute" class="quick-nav-link">Join Us</a>
   </div>
 </div>
@@ -588,16 +606,35 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   </div>
 </div>
 
-<div id="roles" class="committee-container">
-  <details class="roles-details">
-    <summary>About the Roles <span class="roles-hint">What each committee position does</span></summary>
+<div id="contribute" class="committee-container committee-contribute-section">
+  <h2 class="contribute-header">Join Our Committees</h2>
+  <p class="join-lead">SQAI is built by volunteers from research, industry, and the student community. Whether your strengths are in technical reviews, event coordination, communications, or strategic planning, there's a place for you on the SQAI 2027 team.</p>
+  <div class="join-benefits">
+    <span><i class="bi bi-people"></i>Connect with leading quantum AI researchers and professionals</span>
+    <span><i class="bi bi-compass"></i>Shape an emerging field</span>
+    <span><i class="bi bi-mortarboard"></i>Gain conference organizing experience</span>
+    <span><i class="bi bi-lightning-charge"></i>Work at the frontier of quantum computing and AI</span>
+  </div>
+
+  <h3 class="join-subhead">Open Now</h3>
+  <div class="join-open">
+    <div class="join-card"><span class="join-team">OC</span><span class="join-role">Publications Chair</span><span class="join-desc">Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20Publications%20Chair">Apply →</a></div>
+    <div class="join-card"><span class="join-team">OC</span><span class="join-role">Volunteer Chair</span><span class="join-desc">Recruits, trains, and coordinates the volunteer team that keeps the event running smoothly.</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20Volunteer%20Chair">Apply →</a></div>
+    <div class="join-card"><span class="join-team">TPC</span><span class="join-role">Area Chairs</span><span class="join-desc">Subject-matter experts who supervise reviews in their specific technical domains.</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20Area%20Chairs">Apply →</a></div>
+    <div class="join-card"><span class="join-team">TPC</span><span class="join-role">TPC Members (Reviewers)</span><span class="join-desc">Evaluates submitted papers, provides detailed reviews, and contributes to the scientific quality of the conference.</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20TPC%20Members%20%28Reviewers%29">Apply →</a></div>
+    <div class="join-card"><span class="join-team">SC</span><span class="join-role">SC Members</span><span class="join-desc">Guide the long-term direction and continuity of the SQAI conference series.</span><a class="join-apply" href="mailto:info@sqai.org?subject=SQAI%202027%20%E2%80%93%20SC%20Members">Apply →</a></div>
+  </div>
+  <p class="join-cta">Interested in a role that isn't listed, or have questions? <a href="mailto:info@sqai.org" class="btn btn-outline-info btn-sm">Email info@sqai.org</a></p>
+
+  <details id="roles" class="roles-details">
+    <summary>All Committee Roles <span class="roles-hint">What every position does</span></summary>
     <div class="roles-body">
       <h3 class="roles-group">Organizing Committee (OC)</h3>
       <p class="roles-intro">The <strong>Organizing Committee (OC)</strong> oversees the overall planning and execution of the conference, including logistics, sponsorships, publicity, platform support, and on-site coordination.</p>
       <dl class="roles-list">
         <dt>General Chair</dt><dd>Provides overall leadership, sets the vision, coordinates all committees, and serves as the primary representative of SQAI to the broader community.</dd>
         <dt>Program Chair</dt><dd>Designs the overall summit program, coordinating sessions, speakers, and the schedule across all tracks.</dd>
-        <dt>Publications Chair</dt><dd>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</dd>
+        <dt>Publications Chair<span class="role-open">Open</span></dt><dd>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</dd>
         <dt>Sponsorship Co-Chairs</dt><dd>Develop strategies to secure financial support, create sponsorship packages, and build relationships with potential sponsors.</dd>
         <dt>Finance Chair</dt><dd>Oversees the conference budget, financial planning, and expense management.</dd>
         <dt>Panels Chair</dt><dd>Curates and moderates panel discussions, bringing together speakers from research, industry, and policy.</dd>
@@ -606,57 +643,18 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <dt>Social Media Chair</dt><dd>Runs the summit's social media presence, sharing announcements, highlights, and live coverage.</dd>
         <dt>Multimedia Chair</dt><dd>Handles photography, video, and visual content before, during, and after the event.</dd>
         <dt>Logistics Co-Chairs</dt><dd>Coordinate all operational aspects including venue arrangements, audiovisual setup, and on-site management in Taiwan and the US.</dd>
-        <dt>Volunteer Chair</dt><dd>Recruits, trains, and coordinates the volunteer team that keeps the event running smoothly.</dd>
+        <dt>Volunteer Chair<span class="role-open">Open</span></dt><dd>Recruits, trains, and coordinates the volunteer team that keeps the event running smoothly.</dd>
       </dl>
       <h3 class="roles-group">Technical Program Committee (TPC)</h3>
       <dl class="roles-list">
         <dt>TPC Co-Chairs</dt><dd>Leads the entire review process and scientific program development, overseeing area chairs and ensuring review quality.</dd>
-        <dt>Area Chairs</dt><dd>Subject-matter experts who supervise reviews in their specific technical domains.</dd>
-        <dt>TPC Members</dt><dd>Evaluates submitted papers, provides detailed reviews, and contributes to the scientific quality of the conference.</dd>
+        <dt>Area Chairs<span class="role-open">Open</span></dt><dd>Subject-matter experts who supervise reviews in their specific technical domains.</dd>
+        <dt>TPC Members<span class="role-open">Open</span></dt><dd>Evaluates submitted papers, provides detailed reviews, and contributes to the scientific quality of the conference.</dd>
+      </dl>
+      <h3 class="roles-group">Steering Committee (SC)</h3>
+      <dl class="roles-list">
+        <dt>SC Members<span class="role-open">Open</span></dt><dd>Guide the long-term direction and continuity of the SQAI conference series.</dd>
       </dl>
     </div>
   </details>
-</div>
-
-<div id="contribute" class="committee-container committee-contribute-section">
-  <h2 class="contribute-header">Join Our Committees</h2>
-  <div class="contribute-content">
-    <div class="contribute-text">
-      <p>We're actively recruiting passionate volunteers for all our committees. By joining SQAI, you'll:</p>
-      <ul>
-        <li>Connect with leading researchers and industry professionals in quantum AI</li>
-        <li>Shape the direction of this emerging and transformative field</li>
-        <li>Gain valuable experience in academic conference organization</li>
-        <li>Be at the forefront of quantum computing and AI integration</li>
-      </ul>
-      <p>Whether your strengths are in technical reviews, event coordination, communications, or strategic planning, there's a meaningful role for you in building SQAI 2027.</p>
-      <p>We are also building out the <strong>Steering Committee</strong> — which guides the long-term direction and continuity of the SQAI conference series. If you're interested in joining, please reach out.</p>
-      <p class="contribute-action">Reach out via email: <a href="mailto:info@sqai.org" class="contribute-email">info@sqai.org</a></p>
-    </div>
-    <div class="contribute-highlight">
-      <h3>Open Positions</h3>
-      <div class="open-positions">
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">Publications Chair</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">OC</span>
-          <span class="position-role">Volunteer Chair</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">TPC</span>
-          <span class="position-role">Area Chairs (Multiple Areas)</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">TPC</span>
-          <span class="position-role">TPC Members (Reviewers)</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">SC</span>
-          <span class="position-role">Steering Committee Members</span>
-        </div>
-      </div>
-    </div>
-  </div>
 </div>
