@@ -304,6 +304,24 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
 .tpc-open a { font-style: normal; color: #5eead4; }
 .tpc-join { text-align: center; margin: 1rem 0 0; color: #94a3b8; font-size: .95rem; }
 .tpc-join a { color: #5eead4; font-weight: 600; }
+/* People-first layout: TPC member avatars + collapsible role guide */
+.tpc-entry { display: flex; align-items: center; gap: .85rem; }
+.tpc-avatar { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .95rem; letter-spacing: .02em; color: #e0e7ff; background: linear-gradient(135deg, #4f46e5 0%, #0d9488 100%); border: 2px solid rgba(129,140,248,.45); }
+.tpc-person { min-width: 0; }
+.roles-details { background: linear-gradient(160deg, #1e1b4b 0%, #2e2a5e 100%); border: 1px solid rgba(129,140,248,.25); border-radius: 12px; padding: 0; }
+.roles-details > summary { cursor: pointer; list-style: none; padding: 1.1rem 1.5rem; font-size: 1.3rem; font-weight: 600; color: #e0e7ff; display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
+.roles-details > summary::-webkit-details-marker { display: none; }
+.roles-details > summary::before { content: "▸"; color: #818cf8; transition: transform .2s; display: inline-block; }
+.roles-details[open] > summary::before { transform: rotate(90deg); }
+.roles-hint { font-size: .9rem; font-weight: 400; color: #94a3b8; }
+.roles-body { padding: 0 1.5rem 1.25rem; }
+.roles-group { font-size: 1.05rem; color: #a5b4fc; margin: 1.25rem 0 .5rem; }
+.roles-intro { color: #cbd5e1; font-size: .92rem; margin-bottom: .5rem; }
+.roles-list { display: grid; grid-template-columns: minmax(160px, 220px) 1fr; margin: 0; }
+.roles-list dt, .roles-list dd { padding: .6rem 0; border-top: 1px solid rgba(129,140,248,.15); margin: 0; }
+.roles-list dt { font-weight: 600; color: #c7d2fe; padding-right: 1rem; }
+.roles-list dd { color: #cbd5e1; font-size: .92rem; }
+@media (max-width: 640px) { .roles-list { grid-template-columns: 1fr; } .roles-list dd { border-top: 0; padding-top: 0; } }
 </style>
 
 # 委員會
@@ -322,6 +340,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <a href="#steering-committee" class="quick-nav-link">指導委員會</a>
   </div>
   <div class="info-nav">
+    <a href="#roles" class="quick-nav-link">職位介紹</a>
     <a href="#contribute" class="quick-nav-link">加入我們</a>
   </div>
 </div>
@@ -331,14 +350,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <div class="committee-description">
     籌備委員會負責協調大會的後勤、溝通聯繫及整體活動架構。
   </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
   <div class="committee-members">
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
@@ -370,15 +381,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <h3 class="member-name"><a href="https://researchoutput.ncku.edu.tw/en/persons/chi-chuan-hwang" target="_blank">黃吉川</a></h3>
         <div class="member-title">技術議程共同主席</div>
         <div class="member-affiliation">成大工學院教授</div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">出版主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
     <div class="member-card">
@@ -459,69 +461,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <div class="member-affiliation">新創公司創辦人</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">志工主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="committee-role-card" style="margin-top: 2rem;">
-    <p><strong>籌備委員會</strong>負責大會整體的規劃與執行，包括後勤協調、贊助管理、宣傳推廣、平台支援及現場活動統籌。</p>
-    <div class="role-descriptions">
-      <div class="role-item">
-        <h4>總主席</h4>
-        <p>提供整體領導，設定大會願景，協調所有委員會，並擔任 SQAI 對外的主要代表。</p>
-      </div>
-      <div class="role-item">
-        <h4>議程主席</h4>
-        <p>規劃大會整體議程，統籌各軌的場次、講者與時程安排。</p>
-      </div>
-      <div class="role-item">
-        <h4>出版主席</h4>
-        <p>監督大會論文集及錄取論文的準備、排版與發布事宜。</p>
-      </div>
-      <div class="role-item">
-        <h4>贊助共同主席</h4>
-        <p>制定並執行爭取財務支持的策略，建立贊助套餐並維繫潛在贊助商關係。</p>
-      </div>
-      <div class="role-item">
-        <h4>財務主席</h4>
-        <p>監管大會預算、財務規劃及費用管理。</p>
-      </div>
-      <div class="role-item">
-        <h4>座談主席</h4>
-        <p>策劃並主持座談會，匯集研究、產業與政策領域的講者。</p>
-      </div>
-      <div class="role-item">
-        <h4>新創主席</h4>
-        <p>透過展示、提案及與投資人和業界的交流，連結量子與 AI 新創團隊。</p>
-      </div>
-      <div class="role-item">
-        <h4>宣傳主席</h4>
-        <p>透過新聞稿及學術與業界夥伴的推廣活動宣傳大會。</p>
-      </div>
-      <div class="role-item">
-        <h4>社群媒體主席</h4>
-        <p>經營大會社群媒體，發布公告、精彩回顧與即時報導。</p>
-      </div>
-      <div class="role-item">
-        <h4>多媒體主席</h4>
-        <p>負責活動前、中、後的攝影、影像及視覺內容。</p>
-      </div>
-      <div class="role-item">
-        <h4>後勤共同主席</h4>
-        <p>協調台灣與美國兩地的所有運營事務，包括場地安排、視聽設備及現場管理。</p>
-      </div>
-      <div class="role-item">
-        <h4>志工主席</h4>
-        <p>招募、培訓並協調志工團隊，確保活動順利進行。</p>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -530,14 +469,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <div class="committee-description">
     技術議程委員會（TPC）負責審查投稿、規劃研究議程並引領 SQAI 的學術方向，確保大會的學術與技術品質。技術領域包括：量子機器學習（QML）、量子 AI 硬體、量子資料科學、混合系統、應用領域、效能評測、倫理／社會／哲學等。
   </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
   <div class="committee-members">
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
@@ -557,50 +488,19 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     </div>
   </div>
 
-  <h3 class="tpc-subheader">領域主席</h3>
-  <div class="tpc-panel">
-    <div class="tpc-list">
-      <div class="tpc-entry"><span class="tpc-area">量子機器學習</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">量子 AI 硬體</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">量子資料科學</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">混合系統</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">應用領域</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">效能評測</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">倫理／社會／哲學</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
-    </div>
-  </div>
-
   <h3 class="tpc-subheader">技術委員</h3>
   <!--
     TPC MEMBERS (reviewers): one line per confirmed member, sorted by last name. No photos.
-    <div class="tpc-entry"><a class="tpc-name" href="LINKEDIN_URL" target="_blank" rel="noopener">Full Name</a><span class="tpc-aff">Affiliation</span></div>
+    <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">FN</span><div class="tpc-person"><a class="tpc-name" href="LINKEDIN_URL" target="_blank" rel="noopener">Full Name</a><span class="tpc-aff">Affiliation</span></div></div>
   -->
   <div class="tpc-panel">
     <div class="tpc-list">
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank" rel="noopener">Manish Aggarwal</a><span class="tpc-aff">AspenTech 資深工程師</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/wonjun-baek/" target="_blank" rel="noopener">Wonjun Baek</a><span class="tpc-aff">QISCA 會長</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/austin-hua/" target="_blank" rel="noopener">華士頓</a><span class="tpc-aff">SQAI 創辦人</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank" rel="noopener">Sha Marefati</a><span class="tpc-aff">CuraQ Health 執行長</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/jerwinprabu/" target="_blank" rel="noopener">Jerwin Prabu A</a><span class="tpc-aff">Addverb Technologies（印度）</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/bikramjit-saha-44b3251a0/" target="_blank" rel="noopener">Bikramjit Saha</a><span class="tpc-aff">DSU Bangalore 助理教授</span></div>
-    </div>
-  </div>
-  <p class="tpc-join">有興趣擔任 SQAI-A 2027 審稿人？歡迎學術界與產業界人士加入。<a href="mailto:info@sqai.org?subject=SQAI-A%202027%20TPC%20Reviewer">申請加入技術委員會</a></p>
-
-  <div class="committee-role-card" style="margin-top: 2rem;">
-    <div class="role-descriptions">
-      <div class="role-item">
-        <h4>技術議程共同主席</h4>
-        <p>領導整個審稿流程與學術議程規劃，監督領域主席並確保審查品質。</p>
-      </div>
-      <div class="role-item">
-        <h4>技術委員</h4>
-        <p>評審投稿論文，提供詳細審稿意見，貢獻大會的學術品質。</p>
-      </div>
-      <div class="role-item">
-        <h4>領域主席</h4>
-        <p>負責特定技術領域的審稿監督工作。</p>
-      </div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">MA</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank" rel="noopener">Manish Aggarwal</a><span class="tpc-aff">AspenTech 資深工程師</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">WB</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/wonjun-baek/" target="_blank" rel="noopener">Wonjun Baek</a><span class="tpc-aff">QISCA 會長</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">華</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/austin-hua/" target="_blank" rel="noopener">華士頓</a><span class="tpc-aff">SQAI 創辦人</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">SM</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank" rel="noopener">Sha Marefati</a><span class="tpc-aff">CuraQ Health 執行長</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">JP</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/jerwinprabu/" target="_blank" rel="noopener">Jerwin Prabu A</a><span class="tpc-aff">Addverb Technologies（印度）</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">BS</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/bikramjit-saha-44b3251a0/" target="_blank" rel="noopener">Bikramjit Saha</a><span class="tpc-aff">DSU Bangalore 助理教授</span></div></div>
     </div>
   </div>
 </div>
@@ -610,14 +510,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <div class="committee-description">
     指導委員會（SC）為系列大會提供長遠願景與延續性，確保活動持續成長並回應量子 AI 社群的需求。
   </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
   <div class="committee-members">
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
@@ -635,16 +527,37 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <div class="member-affiliation">臺大資工系教授</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">指導委員</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
   </div>
+</div>
+
+<div id="roles" class="committee-container">
+  <details class="roles-details">
+    <summary>職位介紹 <span class="roles-hint">各委員會職位的職責說明</span></summary>
+    <div class="roles-body">
+      <h3 class="roles-group">籌備委員會（OC）</h3>
+      <p class="roles-intro"><strong>籌備委員會</strong>負責大會整體的規劃與執行，包括後勤協調、贊助管理、宣傳推廣、平台支援及現場活動統籌。</p>
+      <dl class="roles-list">
+        <dt>總主席</dt><dd>提供整體領導，設定大會願景，協調所有委員會，並擔任 SQAI 對外的主要代表。</dd>
+        <dt>議程主席</dt><dd>規劃大會整體議程，統籌各軌的場次、講者與時程安排。</dd>
+        <dt>出版主席</dt><dd>監督大會論文集及錄取論文的準備、排版與發布事宜。</dd>
+        <dt>贊助共同主席</dt><dd>制定並執行爭取財務支持的策略，建立贊助套餐並維繫潛在贊助商關係。</dd>
+        <dt>財務主席</dt><dd>監管大會預算、財務規劃及費用管理。</dd>
+        <dt>座談主席</dt><dd>策劃並主持座談會，匯集研究、產業與政策領域的講者。</dd>
+        <dt>新創主席</dt><dd>透過展示、提案及與投資人和業界的交流，連結量子與 AI 新創團隊。</dd>
+        <dt>宣傳主席</dt><dd>透過新聞稿及學術與業界夥伴的推廣活動宣傳大會。</dd>
+        <dt>社群媒體主席</dt><dd>經營大會社群媒體，發布公告、精彩回顧與即時報導。</dd>
+        <dt>多媒體主席</dt><dd>負責活動前、中、後的攝影、影像及視覺內容。</dd>
+        <dt>後勤共同主席</dt><dd>協調台灣與美國兩地的所有運營事務，包括場地安排、視聽設備及現場管理。</dd>
+        <dt>志工主席</dt><dd>招募、培訓並協調志工團隊，確保活動順利進行。</dd>
+      </dl>
+      <h3 class="roles-group">技術議程委員會（TPC）</h3>
+      <dl class="roles-list">
+        <dt>技術議程共同主席</dt><dd>領導整個審稿流程與學術議程規劃，監督領域主席並確保審查品質。</dd>
+        <dt>領域主席</dt><dd>負責特定技術領域的審稿監督工作。</dd>
+        <dt>技術委員</dt><dd>評審投稿論文，提供詳細審稿意見，貢獻大會的學術品質。</dd>
+      </dl>
+    </div>
+  </details>
 </div>
 
 <div id="contribute" class="committee-container committee-contribute-section">
@@ -676,6 +589,10 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <div class="position-item">
           <span class="position-team">TPC</span>
           <span class="position-role">多個領域主席</span>
+        </div>
+        <div class="position-item">
+          <span class="position-team">TPC</span>
+          <span class="position-role">技術委員（審稿人）</span>
         </div>
         <div class="position-item">
           <span class="position-team">SC</span>

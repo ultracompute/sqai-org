@@ -360,6 +360,24 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
 .tpc-open a { font-style: normal; color: #5eead4; }
 .tpc-join { text-align: center; margin: 1rem 0 0; color: #94a3b8; font-size: .95rem; }
 .tpc-join a { color: #5eead4; font-weight: 600; }
+/* People-first layout: TPC member avatars + collapsible role guide */
+.tpc-entry { display: flex; align-items: center; gap: .85rem; }
+.tpc-avatar { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .95rem; letter-spacing: .02em; color: #e0e7ff; background: linear-gradient(135deg, #4f46e5 0%, #0d9488 100%); border: 2px solid rgba(129,140,248,.45); }
+.tpc-person { min-width: 0; }
+.roles-details { background: linear-gradient(160deg, #1e1b4b 0%, #2e2a5e 100%); border: 1px solid rgba(129,140,248,.25); border-radius: 12px; padding: 0; }
+.roles-details > summary { cursor: pointer; list-style: none; padding: 1.1rem 1.5rem; font-size: 1.3rem; font-weight: 600; color: #e0e7ff; display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
+.roles-details > summary::-webkit-details-marker { display: none; }
+.roles-details > summary::before { content: "▸"; color: #818cf8; transition: transform .2s; display: inline-block; }
+.roles-details[open] > summary::before { transform: rotate(90deg); }
+.roles-hint { font-size: .9rem; font-weight: 400; color: #94a3b8; }
+.roles-body { padding: 0 1.5rem 1.25rem; }
+.roles-group { font-size: 1.05rem; color: #a5b4fc; margin: 1.25rem 0 .5rem; }
+.roles-intro { color: #cbd5e1; font-size: .92rem; margin-bottom: .5rem; }
+.roles-list { display: grid; grid-template-columns: minmax(160px, 220px) 1fr; margin: 0; }
+.roles-list dt, .roles-list dd { padding: .6rem 0; border-top: 1px solid rgba(129,140,248,.15); margin: 0; }
+.roles-list dt { font-weight: 600; color: #c7d2fe; padding-right: 1rem; }
+.roles-list dd { color: #cbd5e1; font-size: .92rem; }
+@media (max-width: 640px) { .roles-list { grid-template-columns: 1fr; } .roles-list dd { border-top: 0; padding-top: 0; } }
 </style>
 
 # Committees
@@ -378,6 +396,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     <a href="#steering-committee" class="quick-nav-link">Steering Committee</a>
   </div>
   <div class="info-nav">
+    <a href="#roles" class="quick-nav-link">About the Roles</a>
     <a href="#contribute" class="quick-nav-link">Join Us</a>
   </div>
 </div>
@@ -387,14 +406,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <div class="committee-description">
     The Organizing Committee coordinates the conference logistics, communications, and overall structure of the event.
   </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
   <div class="committee-members">
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
@@ -426,15 +437,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <h3 class="member-name"><a href="https://researchoutput.ncku.edu.tw/en/persons/chi-chuan-hwang" target="_blank">Chi-Chuan Hwang</a></h3>
         <div class="member-title">TPC Co-Chair</div>
         <div class="member-affiliation">NCKU ES Professor</div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Publications Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
     <div class="member-card">
@@ -515,69 +517,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <div class="member-affiliation">Startup Founder</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Volunteer Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="committee-role-card" style="margin-top: 2rem;">
-    <p>The <strong>Organizing Committee (OC)</strong> oversees the overall planning and execution of the conference, including logistics, sponsorships, publicity, platform support, and on-site coordination.</p>
-    <div class="role-descriptions">
-      <div class="role-item">
-        <h4>General Chair</h4>
-        <p>Provides overall leadership, sets the vision, coordinates all committees, and serves as the primary representative of SQAI to the broader community.</p>
-      </div>
-      <div class="role-item">
-        <h4>Program Chair</h4>
-        <p>Designs the overall summit program, coordinating sessions, speakers, and the schedule across all tracks.</p>
-      </div>
-      <div class="role-item">
-        <h4>Publications Chair</h4>
-        <p>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</p>
-      </div>
-      <div class="role-item">
-        <h4>Sponsorship Co-Chairs</h4>
-        <p>Develop strategies to secure financial support, create sponsorship packages, and build relationships with potential sponsors.</p>
-      </div>
-      <div class="role-item">
-        <h4>Finance Chair</h4>
-        <p>Oversees the conference budget, financial planning, and expense management.</p>
-      </div>
-      <div class="role-item">
-        <h4>Panels Chair</h4>
-        <p>Curates and moderates panel discussions, bringing together speakers from research, industry, and policy.</p>
-      </div>
-      <div class="role-item">
-        <h4>Startups Chair</h4>
-        <p>Connects quantum and AI startups with the summit through showcases, pitches, and networking with investors and industry.</p>
-      </div>
-      <div class="role-item">
-        <h4>Publicity Chair</h4>
-        <p>Promotes the conference through press releases and outreach to academic and industry partners.</p>
-      </div>
-      <div class="role-item">
-        <h4>Social Media Chair</h4>
-        <p>Runs the summit's social media presence, sharing announcements, highlights, and live coverage.</p>
-      </div>
-      <div class="role-item">
-        <h4>Multimedia Chair</h4>
-        <p>Handles photography, video, and visual content before, during, and after the event.</p>
-      </div>
-      <div class="role-item">
-        <h4>Logistics Co-Chairs</h4>
-        <p>Coordinate all operational aspects including venue arrangements, audiovisual setup, and on-site management in Taiwan and the US.</p>
-      </div>
-      <div class="role-item">
-        <h4>Volunteer Chair</h4>
-        <p>Recruits, trains, and coordinates the volunteer team that keeps the event running smoothly.</p>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -586,14 +525,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <div class="committee-description">
     The Technical Program Committee (TPC) ensures academic and technical quality by reviewing submissions, designing the research program, and shaping the scientific direction of SQAI. Technical areas include: Quantum Machine Learning (QML), QAI Hardware, Quantum Data Science, Hybrid Systems, Applications, Benchmarking/Performance, Ethics/Society/Philosophy, and more.
   </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
   <div class="committee-members">
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/christian.png')"></div>
@@ -613,50 +544,19 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
     </div>
   </div>
 
-  <h3 class="tpc-subheader">Area Chairs</h3>
-  <div class="tpc-panel">
-    <div class="tpc-list">
-      <div class="tpc-entry"><span class="tpc-area">Quantum Machine Learning</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">Quantum AI Hardware</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">Quantum Data Science</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">Hybrid Classical–Quantum Systems</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">Applications</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">Benchmarking &amp; Performance</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
-      <div class="tpc-entry"><span class="tpc-area">Ethics, Society &amp; Philosophy</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
-    </div>
-  </div>
-
   <h3 class="tpc-subheader">TPC Members</h3>
   <!--
     TPC MEMBERS (reviewers): one line per confirmed member, sorted by last name. No photos.
-    <div class="tpc-entry"><a class="tpc-name" href="LINKEDIN_URL" target="_blank" rel="noopener">Full Name</a><span class="tpc-aff">Affiliation</span></div>
+    <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">FN</span><div class="tpc-person"><a class="tpc-name" href="LINKEDIN_URL" target="_blank" rel="noopener">Full Name</a><span class="tpc-aff">Affiliation</span></div></div>
   -->
   <div class="tpc-panel">
     <div class="tpc-list">
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank" rel="noopener">Manish Aggarwal</a><span class="tpc-aff">AspenTech Senior Engineer</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/wonjun-baek/" target="_blank" rel="noopener">Wonjun Baek</a><span class="tpc-aff">QISCA President</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/austin-hua/" target="_blank" rel="noopener">Austin Hua</a><span class="tpc-aff">SQAI Founder</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank" rel="noopener">Sha Marefati</a><span class="tpc-aff">CuraQ Health CEO</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/jerwinprabu/" target="_blank" rel="noopener">Jerwin Prabu A</a><span class="tpc-aff">Addverb Technologies, India</span></div>
-      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/bikramjit-saha-44b3251a0/" target="_blank" rel="noopener">Bikramjit Saha</a><span class="tpc-aff">DSU Bangalore Assistant Professor</span></div>
-    </div>
-  </div>
-  <p class="tpc-join">Interested in reviewing for SQAI-A 2027? We welcome reviewers from academia and industry. <a href="mailto:info@sqai.org?subject=SQAI-A%202027%20TPC%20Reviewer">Apply to join the TPC</a></p>
-
-  <div class="committee-role-card" style="margin-top: 2rem;">
-    <div class="role-descriptions">
-      <div class="role-item">
-        <h4>TPC Co-Chairs</h4>
-        <p>Leads the entire review process and scientific program development, overseeing area chairs and ensuring review quality.</p>
-      </div>
-      <div class="role-item">
-        <h4>TPC Member</h4>
-        <p>Evaluates submitted papers, provides detailed reviews, and contributes to the scientific quality of the conference.</p>
-      </div>
-      <div class="role-item">
-        <h4>Area Chairs</h4>
-        <p>Subject-matter experts who supervise reviews in their specific technical domains.</p>
-      </div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">MA</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank" rel="noopener">Manish Aggarwal</a><span class="tpc-aff">AspenTech Senior Engineer</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">WB</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/wonjun-baek/" target="_blank" rel="noopener">Wonjun Baek</a><span class="tpc-aff">QISCA President</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">AH</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/austin-hua/" target="_blank" rel="noopener">Austin Hua</a><span class="tpc-aff">SQAI Founder</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">SM</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank" rel="noopener">Sha Marefati</a><span class="tpc-aff">CuraQ Health CEO</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">JP</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/jerwinprabu/" target="_blank" rel="noopener">Jerwin Prabu A</a><span class="tpc-aff">Addverb Technologies, India</span></div></div>
+      <div class="tpc-entry"><span class="tpc-avatar" aria-hidden="true">BS</span><div class="tpc-person"><a class="tpc-name" href="https://www.linkedin.com/in/bikramjit-saha-44b3251a0/" target="_blank" rel="noopener">Bikramjit Saha</a><span class="tpc-aff">DSU Bangalore Assistant Professor</span></div></div>
     </div>
   </div>
 </div>
@@ -666,14 +566,6 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <div class="committee-description">
     The Steering Committee (SC) provides long-term vision and continuity for the conference series, ensuring the event grows and evolves to meet the needs of the quantum AI community.
   </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
   <div class="committee-members">
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
@@ -691,16 +583,37 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <div class="member-affiliation">NTU CS Professor</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">SC Member</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
   </div>
+</div>
+
+<div id="roles" class="committee-container">
+  <details class="roles-details">
+    <summary>About the Roles <span class="roles-hint">What each committee position does</span></summary>
+    <div class="roles-body">
+      <h3 class="roles-group">Organizing Committee (OC)</h3>
+      <p class="roles-intro">The <strong>Organizing Committee (OC)</strong> oversees the overall planning and execution of the conference, including logistics, sponsorships, publicity, platform support, and on-site coordination.</p>
+      <dl class="roles-list">
+        <dt>General Chair</dt><dd>Provides overall leadership, sets the vision, coordinates all committees, and serves as the primary representative of SQAI to the broader community.</dd>
+        <dt>Program Chair</dt><dd>Designs the overall summit program, coordinating sessions, speakers, and the schedule across all tracks.</dd>
+        <dt>Publications Chair</dt><dd>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</dd>
+        <dt>Sponsorship Co-Chairs</dt><dd>Develop strategies to secure financial support, create sponsorship packages, and build relationships with potential sponsors.</dd>
+        <dt>Finance Chair</dt><dd>Oversees the conference budget, financial planning, and expense management.</dd>
+        <dt>Panels Chair</dt><dd>Curates and moderates panel discussions, bringing together speakers from research, industry, and policy.</dd>
+        <dt>Startups Chair</dt><dd>Connects quantum and AI startups with the summit through showcases, pitches, and networking with investors and industry.</dd>
+        <dt>Publicity Chair</dt><dd>Promotes the conference through press releases and outreach to academic and industry partners.</dd>
+        <dt>Social Media Chair</dt><dd>Runs the summit's social media presence, sharing announcements, highlights, and live coverage.</dd>
+        <dt>Multimedia Chair</dt><dd>Handles photography, video, and visual content before, during, and after the event.</dd>
+        <dt>Logistics Co-Chairs</dt><dd>Coordinate all operational aspects including venue arrangements, audiovisual setup, and on-site management in Taiwan and the US.</dd>
+        <dt>Volunteer Chair</dt><dd>Recruits, trains, and coordinates the volunteer team that keeps the event running smoothly.</dd>
+      </dl>
+      <h3 class="roles-group">Technical Program Committee (TPC)</h3>
+      <dl class="roles-list">
+        <dt>TPC Co-Chairs</dt><dd>Leads the entire review process and scientific program development, overseeing area chairs and ensuring review quality.</dd>
+        <dt>Area Chairs</dt><dd>Subject-matter experts who supervise reviews in their specific technical domains.</dd>
+        <dt>TPC Members</dt><dd>Evaluates submitted papers, provides detailed reviews, and contributes to the scientific quality of the conference.</dd>
+      </dl>
+    </div>
+  </details>
 </div>
 
 <div id="contribute" class="committee-container committee-contribute-section">
@@ -732,6 +645,10 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
         <div class="position-item">
           <span class="position-team">TPC</span>
           <span class="position-role">Area Chairs (Multiple Areas)</span>
+        </div>
+        <div class="position-item">
+          <span class="position-team">TPC</span>
+          <span class="position-role">TPC Members (Reviewers)</span>
         </div>
         <div class="position-item">
           <span class="position-team">SC</span>
