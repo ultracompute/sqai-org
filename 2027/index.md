@@ -94,14 +94,14 @@ a.org-card:hover .org-card-link { text-decoration: underline; }
   <a class="org-card" href="https://ultracompute.com" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/uci-logo.png" alt="ULTRACOMPUTE" style="max-height: 56px;" /></div>
     <div class="org-card-name">ULTRACOMPUTE</div>
-    <div class="org-card-role">Host</div>
-    <p class="org-card-desc">ULTRACOMPUTE (UCI) is a Washington, D.C. nonprofit organization dedicated to advancing quantum software research. UCI's founder, Austin Hua, founded SQAI in 2021 as the world's first academic conference dedicated to quantum AI.</p>
+    <div class="org-card-role">Founding Community</div>
+    <p class="org-card-desc">ULTRACOMPUTE (UCI) is a research direction and a community. As a research topic, ultracomputing explores how quantum software and AI can push computation beyond classical limits; as a community, ULTRACOMPUTE connects the researchers, students, and builders working toward that goal. Austin Hua, who started the ULTRACOMPUTE initiative, founded SQAI in 2021 as the world's first academic conference dedicated to quantum AI.</p>
   </a>
   <a class="org-card" href="https://icunit.com" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/icu-logo.png" alt="ICUnit" style="max-height: 56px;" /></div>
     <div class="org-card-name">ICUnit</div>
     <div class="org-card-role">Host</div>
-    <p class="org-card-desc">ICUnit (ICU) is a sister company of ULTRACOMPUTE advancing the qubit as a standard measurement unit and BCI hardware/software research.</p>
+    <p class="org-card-desc">ICUnit (ICU) is a sister initiative within the ULTRACOMPUTE community, advancing the qubit as a standard measurement unit and BCI hardware/software research.</p>
   </a>
   <a class="org-card" href="https://ntuqc.com" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo-crop.png" alt="NTU Quantum Club" style="max-height: 60px;" /></div>
@@ -155,7 +155,7 @@ a.org-card:hover .org-card-link { text-decoration: underline; }
 
 ## Connect with Us
 
-<p style="color:#94a3b8; margin-bottom:1rem;">Follow Ultracompute on social media for the latest SQAI 2027 updates:</p>
+<p style="color:#94a3b8; margin-bottom:1rem;">Follow the ULTRACOMPUTE community on social media for the latest SQAI 2027 updates:</p>
 
 <div class="d-flex flex-wrap gap-3 mt-2">
   <a href="https://www.linkedin.com/company/ultracomputing" target="_blank" rel="noopener" class="btn btn-outline-secondary">

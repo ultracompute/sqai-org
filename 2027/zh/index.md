@@ -95,14 +95,14 @@ a.org-card:hover .org-card-link { text-decoration: underline; }
   <a class="org-card" href="https://ultracompute.com" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/uci-logo.png" alt="ULTRACOMPUTE" style="max-height: 56px;" /></div>
     <div class="org-card-name">ULTRACOMPUTE</div>
-    <div class="org-card-role">主辦單位</div>
-    <p class="org-card-desc">ULTRACOMPUTE（UCI）是一個位於華盛頓特區的非營利組織，致力於推動量子軟體研究。UCI 創辦人 Austin Hua 於 2021 年創立 SQAI，為全球首個專注於量子 AI 的學術會議。</p>
+    <div class="org-card-role">創始社群</div>
+    <p class="org-card-desc">ULTRACOMPUTE（UCI）既是一個研究方向，也是一個社群。作為研究主題，「極致計算」探索量子軟體與 AI 如何突破古典計算的極限；作為社群，ULTRACOMPUTE 連結致力於此目標的研究者、學生與實踐者。ULTRACOMPUTE 倡議發起人 Austin Hua 於 2021 年創立 SQAI，為全球首個專注於量子 AI 的學術會議。</p>
   </a>
   <a class="org-card" href="https://icunit.com" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/icu-logo.png" alt="ICUnit" style="max-height: 56px;" /></div>
     <div class="org-card-name">ICUnit</div>
     <div class="org-card-role">主辦單位</div>
-    <p class="org-card-desc">ICUnit（ICU）是 ULTRACOMPUTE 的姊妹機構，致力於推動 qubit 作為標準量測單位，以及腦機介面（BCI）軟硬體研究。</p>
+    <p class="org-card-desc">ICUnit（ICU）是 ULTRACOMPUTE 社群中的姊妹計畫，致力於推動 qubit 作為標準量測單位，以及腦機介面（BCI）軟硬體研究。</p>
   </a>
   <a class="org-card" href="https://ntuqc.com" target="_blank" rel="noopener">
     <div class="org-card-logo"><img src="{{ site.baseurl }}/assets/images/ntuqc-logo-crop.png" alt="臺大量子應用社" style="max-height: 60px;" /></div>
