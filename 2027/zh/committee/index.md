@@ -304,7 +304,6 @@ title: "委員會"
     <a href="#organizing-committee" class="quick-nav-link">籌備委員會</a>
     <a href="#technical-program-committee" class="quick-nav-link">技術議程委員會</a>
     <a href="#steering-committee" class="quick-nav-link">指導委員會</a>
-    <a href="#advisory-board" class="quick-nav-link">顧問委員會</a>
   </div>
   <div class="info-nav">
     <a href="#contribute" class="quick-nav-link">加入我們</a>
@@ -358,11 +357,36 @@ title: "委員會"
       </div>
     </div>
     <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-info">
+        <h3 class="member-name">待公布</h3>
+        <div class="member-title">出版主席</div>
+        <div class="member-affiliation">待定</div>
+        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
+        <div class="member-title">贊助主席</div>
+        <div class="member-affiliation">QISCA 會長</div>
+      </div>
+    </div>
+    <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/leina.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan</a></h3>
         <div class="member-title">贊助共同主席</div>
         <div class="member-affiliation">新加坡量子青年聯盟（SQYC）創辦人</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">法利華納?</a></h3>
+        <div class="member-title">財務主席</div>
+        <div class="member-affiliation">政府承包商</div>
       </div>
     </div>
     <div class="member-card">
@@ -379,14 +403,6 @@ title: "委員會"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
         <div class="member-title">座談主席</div>
         <div class="member-affiliation">CuraQ Health 執行長</div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
-        <div class="member-title">贊助主席</div>
-        <div class="member-affiliation">QISCA 會長</div>
       </div>
     </div>
     <div class="member-card">
@@ -428,23 +444,6 @@ title: "委員會"
       </div>
     </div>
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">法利華納?</a></h3>
-        <div class="member-title">財務主席</div>
-        <div class="member-affiliation">政府承包商</div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">出版主席</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
         <h3 class="member-name">待公布</h3>
@@ -471,12 +470,16 @@ title: "委員會"
         <p>監督大會論文集及錄取論文的準備、排版與發布事宜。</p>
       </div>
       <div class="role-item">
-        <h4>新創主席</h4>
-        <p>透過展示、提案及與投資人和業界的交流，連結量子與 AI 新創團隊。</p>
-      </div>
-      <div class="role-item">
         <h4>贊助主席</h4>
         <p>制定並執行爭取財務支持的策略，建立贊助套餐並維繫潛在贊助商關係。</p>
+      </div>
+      <div class="role-item">
+        <h4>財務主席</h4>
+        <p>監管大會預算、財務規劃及費用管理。</p>
+      </div>
+      <div class="role-item">
+        <h4>新創主席</h4>
+        <p>透過展示、提案及與投資人和業界的交流，連結量子與 AI 新創團隊。</p>
       </div>
       <div class="role-item">
         <h4>座談主席</h4>
@@ -497,10 +500,6 @@ title: "委員會"
       <div class="role-item">
         <h4>後勤共同主席</h4>
         <p>協調台灣與美國兩地的所有運營事務，包括場地安排、視聽設備及現場管理。</p>
-      </div>
-      <div class="role-item">
-        <h4>財務主席</h4>
-        <p>監管大會預算、財務規劃及費用管理。</p>
       </div>
       <div class="role-item">
         <h4>志工主席</h4>
@@ -675,41 +674,6 @@ title: "委員會"
   </div>
 </div>
 
-<div id="advisory-board" class="committee-container">
-  <h2 class="committee-header">顧問委員會</h2>
-  <div class="committee-description">
-    顧問委員會由業界領袖與學術專家組成，提供策略指引與專業意見。
-  </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
-  <div class="committee-members">
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">顧問</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">顧問</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-  </div>
-</div>
-
 <div id="contribute" class="committee-container committee-contribute-section">
   <h2 class="contribute-header">加入我們的委員會</h2>
   <div class="contribute-content">
@@ -722,7 +686,7 @@ title: "委員會"
         <li>站在量子計算與 AI 融合的最前沿</li>
       </ul>
       <p>無論您的專長是技術審查、活動統籌、公關傳播還是策略規劃，SQAI 2027 都有適合您的重要職位。</p>
-      <p>我們也正在組建<strong>指導委員會</strong>——負責引領 SQAI 系列大會的長遠方向與延續性——以及<strong>顧問委員會</strong>，匯聚業界與學術界的傑出專家提供策略指引與專業意見。如有興趣擔任上述職位，歡迎來信聯繫。</p>
+      <p>我們也正在組建<strong>指導委員會</strong>——負責引領 SQAI 系列大會的長遠方向與延續性。如有興趣加入，歡迎來信聯繫。</p>
       <p class="contribute-action">歡迎來信聯繫：<a href="mailto:info@sqai.org" class="contribute-email">info@sqai.org</a></p>
     </div>
     <div class="contribute-highlight">
@@ -743,10 +707,6 @@ title: "委員會"
         <div class="position-item">
           <span class="position-team">SC</span>
           <span class="position-role">指導委員</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">AB</span>
-          <span class="position-role">顧問委員</span>
         </div>
       </div>
     </div>

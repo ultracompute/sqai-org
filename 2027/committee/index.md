@@ -360,7 +360,6 @@ title: "Committees"
     <a href="#organizing-committee" class="quick-nav-link">Organizing Committee</a>
     <a href="#technical-program-committee" class="quick-nav-link">Technical Program Committee</a>
     <a href="#steering-committee" class="quick-nav-link">Steering Committee</a>
-    <a href="#advisory-board" class="quick-nav-link">Advisory Board</a>
   </div>
   <div class="info-nav">
     <a href="#contribute" class="quick-nav-link">Join Us</a>
@@ -414,11 +413,36 @@ title: "Committees"
       </div>
     </div>
     <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-info">
+        <h3 class="member-name">To Be Announced</h3>
+        <div class="member-title">Publications Chair</div>
+        <div class="member-affiliation">To be determined</div>
+        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
+        <div class="member-title">Sponsorship Chair</div>
+        <div class="member-affiliation">QISCA President</div>
+      </div>
+    </div>
+    <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/leina.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/leina-tan/" target="_blank">Leina Tan</a></h3>
         <div class="member-title">Sponsorship Co-Chair</div>
         <div class="member-affiliation">Singapore Quantum Youth Collective (SQYC) Founder</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">Farley Warner?</a></h3>
+        <div class="member-title">Finance Chair</div>
+        <div class="member-affiliation">Government Contractor</div>
       </div>
     </div>
     <div class="member-card">
@@ -435,14 +459,6 @@ title: "Committees"
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
         <div class="member-title">Panels Chair</div>
         <div class="member-affiliation">CuraQ Health CEO</div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
-        <div class="member-title">Sponsorship Chair</div>
-        <div class="member-affiliation">QISCA President</div>
       </div>
     </div>
     <div class="member-card">
@@ -484,23 +500,6 @@ title: "Committees"
       </div>
     </div>
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/farley.jpg')"></div>
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/farley-warner-669054a/" target="_blank">Farley Warner?</a></h3>
-        <div class="member-title">Finance Chair</div>
-        <div class="member-affiliation">Government Contractor</div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Publications Chair</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
         <h3 class="member-name">To Be Announced</h3>
@@ -527,12 +526,16 @@ title: "Committees"
         <p>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</p>
       </div>
       <div class="role-item">
-        <h4>Startups Chair</h4>
-        <p>Connects quantum and AI startups with the summit through showcases, pitches, and networking with investors and industry.</p>
-      </div>
-      <div class="role-item">
         <h4>Sponsorship Chair</h4>
         <p>Develops strategies to secure financial support, creates sponsorship packages, and builds relationships with potential sponsors.</p>
+      </div>
+      <div class="role-item">
+        <h4>Finance Chair</h4>
+        <p>Oversees the conference budget, financial planning, and expense management.</p>
+      </div>
+      <div class="role-item">
+        <h4>Startups Chair</h4>
+        <p>Connects quantum and AI startups with the summit through showcases, pitches, and networking with investors and industry.</p>
       </div>
       <div class="role-item">
         <h4>Panels Chair</h4>
@@ -553,10 +556,6 @@ title: "Committees"
       <div class="role-item">
         <h4>Logistics Co-Chairs</h4>
         <p>Coordinate all operational aspects including venue arrangements, audiovisual setup, and on-site management in Taiwan and the US.</p>
-      </div>
-      <div class="role-item">
-        <h4>Finance Chair</h4>
-        <p>Oversees the conference budget, financial planning, and expense management.</p>
       </div>
       <div class="role-item">
         <h4>Volunteer Chair</h4>
@@ -731,41 +730,6 @@ title: "Committees"
   </div>
 </div>
 
-<div id="advisory-board" class="committee-container">
-  <h2 class="committee-header">Advisory Board</h2>
-  <div class="committee-description">
-    Our Advisory Board consists of industry leaders and academic experts who provide strategic guidance and expertise.
-  </div>
-  <!--
-    PLACEHOLDER CARDS: fill in each card when the member is confirmed.
-      photo: put the image in 2027/assets/images/members/ and change placeholder.svg to its filename
-      name:  replace the name text; to link it, use <a href="PROFILE_URL" target="_blank">Full Name</a>
-      title / affiliation: edit the two divs below the name
-      contact: replace the "apply" link with the member's email, or delete the div
-    Delete any card you don't need, or copy one to add more.
-  -->
-  <div class="committee-members">
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Advisor</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
-      <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">Advisor</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-  </div>
-</div>
-
 <div id="contribute" class="committee-container committee-contribute-section">
   <h2 class="contribute-header">Join Our Committees</h2>
   <div class="contribute-content">
@@ -778,7 +742,7 @@ title: "Committees"
         <li>Be at the forefront of quantum computing and AI integration</li>
       </ul>
       <p>Whether your strengths are in technical reviews, event coordination, communications, or strategic planning, there's a meaningful role for you in building SQAI 2027.</p>
-      <p>We are also building out the <strong>Steering Committee</strong> — which guides the long-term direction and continuity of the SQAI conference series — and the <strong>Advisory Board</strong>, which brings in distinguished experts from industry and academia to provide strategic guidance and field expertise. If you're interested in either of these roles, please reach out.</p>
+      <p>We are also building out the <strong>Steering Committee</strong> — which guides the long-term direction and continuity of the SQAI conference series. If you're interested in joining, please reach out.</p>
       <p class="contribute-action">Reach out via email: <a href="mailto:info@sqai.org" class="contribute-email">info@sqai.org</a></p>
     </div>
     <div class="contribute-highlight">
@@ -799,10 +763,6 @@ title: "Committees"
         <div class="position-item">
           <span class="position-team">SC</span>
           <span class="position-role">Steering Committee Members</span>
-        </div>
-        <div class="position-item">
-          <span class="position-team">AB</span>
-          <span class="position-role">Advisory Board Members</span>
         </div>
       </div>
     </div>
