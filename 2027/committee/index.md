@@ -344,6 +344,16 @@ title: "Committees"
 .member-card { position: relative; }
 .member-name a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .member-contact a { position: relative; z-index: 2; }
+
+/* TPC: compact text cards (no photos) for Area Chairs and TPC Members */
+.tpc-subheader { font-size: 1.15rem; border-left: 3px solid #818cf8; padding-left: .75rem; margin: 2.25rem 0 1rem; }
+.tpc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.tpc-grid .member-card { width: auto; margin-bottom: 0; text-align: left; }
+.tpc-grid .member-card:hover { transform: translateY(-3px); }
+.tpc-grid .member-info { padding: 14px 16px; }
+.tpc-grid .member-affiliation { margin-bottom: 0; }
+.tpc-grid .member-contact { margin-top: 6px; }
+.tpc-open .member-name { color: #94a3b8; font-weight: 600; }
 </style>
 
 # Committees
@@ -595,84 +605,84 @@ title: "Committees"
         <div class="member-affiliation">NCKU ES Professor</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+  </div>
+
+  <h3 class="tpc-subheader">Area Chairs</h3>
+  <div class="tpc-grid">
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name">Open position</h3>
         <div class="member-title">Area Chair: QML</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name">Open position</h3>
         <div class="member-title">Area Chair: QAI Hardware</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name">Open position</h3>
         <div class="member-title">Area Chair: Quantum Data Science</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name">Open position</h3>
         <div class="member-title">Area Chair: Hybrid Systems</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name">Open position</h3>
         <div class="member-title">Area Chair: Applications</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name">Open position</h3>
         <div class="member-title">Area Chair: Benchmarking/Performance</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
+        <h3 class="member-name">Open position</h3>
         <div class="member-title">Area Chair: Ethics/Society/Philosophy</div>
         <div class="member-affiliation">To be determined</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>
+  </div>
+
+  <h3 class="tpc-subheader">TPC Members</h3>
+  <!--
+    TPC MEMBERS: one card per confirmed reviewer, sorted by last name. No photos.
+    Copy a card, change the LinkedIn link, name and affiliation. Keep the "open" card last.
+  -->
+  <div class="tpc-grid">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">TPC Member</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank">Manish Aggarwal</a></h3>
+        <div class="member-affiliation">AspenTech Senior Engineer</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">To Be Announced</h3>
-        <div class="member-title">TPC Member</div>
-        <div class="member-affiliation">To be determined</div>
+        <h3 class="member-name">Interested in reviewing?</h3>
+        <div class="member-affiliation">We welcome reviewers from academia and industry.</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
       </div>
     </div>

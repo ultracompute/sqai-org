@@ -288,6 +288,16 @@ title: "委員會"
 .member-card { position: relative; }
 .member-name a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .member-contact a { position: relative; z-index: 2; }
+
+/* TPC: compact text cards (no photos) for Area Chairs and TPC Members */
+.tpc-subheader { font-size: 1.15rem; border-left: 3px solid #818cf8; padding-left: .75rem; margin: 2.25rem 0 1rem; }
+.tpc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.tpc-grid .member-card { width: auto; margin-bottom: 0; text-align: left; }
+.tpc-grid .member-card:hover { transform: translateY(-3px); }
+.tpc-grid .member-info { padding: 14px 16px; }
+.tpc-grid .member-affiliation { margin-bottom: 0; }
+.tpc-grid .member-contact { margin-top: 6px; }
+.tpc-open .member-name { color: #94a3b8; font-weight: 600; }
 </style>
 
 # 委員會
@@ -539,84 +549,84 @@ title: "委員會"
         <div class="member-affiliation">成大工學院教授</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+  </div>
+
+  <h3 class="tpc-subheader">領域主席</h3>
+  <div class="tpc-grid">
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name">徵求中</h3>
         <div class="member-title">領域主席：量子機器學習</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name">徵求中</h3>
         <div class="member-title">領域主席：量子 AI 硬體</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name">徵求中</h3>
         <div class="member-title">領域主席：量子資料科學</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name">徵求中</h3>
         <div class="member-title">領域主席：混合系統</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name">徵求中</h3>
         <div class="member-title">領域主席：應用領域</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name">徵求中</h3>
         <div class="member-title">領域主席：效能評測</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
+        <h3 class="member-name">徵求中</h3>
         <div class="member-title">領域主席：倫理／社會／哲學</div>
         <div class="member-affiliation">待定</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
+  </div>
+
+  <h3 class="tpc-subheader">技術委員</h3>
+  <!--
+    TPC MEMBERS: one card per confirmed reviewer, sorted by last name. No photos.
+    Copy a card, change the LinkedIn link, name and affiliation. Keep the "open" card last.
+  -->
+  <div class="tpc-grid">
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">技術委員</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank">Manish Aggarwal</a></h3>
+        <div class="member-affiliation">AspenTech 資深工程師</div>
       </div>
     </div>
-    <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+    <div class="member-card tpc-open">
       <div class="member-info">
-        <h3 class="member-name">待公布</h3>
-        <div class="member-title">技術委員</div>
-        <div class="member-affiliation">待定</div>
+        <h3 class="member-name">有興趣擔任審稿人？</h3>
+        <div class="member-affiliation">歡迎學術界與產業界人士加入審稿行列。</div>
         <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
       </div>
     </div>
