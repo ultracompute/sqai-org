@@ -17,7 +17,7 @@
         {% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}
       </h1>
     {% endif %}
-    {% assign home_desc = page.description | default: site.description %}
+    {% assign home_desc = page.hero_description | default: page.description | default: site.description %}
     {% if home_desc != none %}
       <p class="lead">
         {{ home_desc | markdownify | replace: '<p>', '<p class="lead">' }}

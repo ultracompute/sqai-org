@@ -1,5 +1,9 @@
 ---
 layout: home
+hero_description: >-
+  <strong>4th International Summit on Quantum and Artificial Intelligence</strong> — July 20 (Taipei) &amp; July 27 (Washington, DC area), 2027 (tentative).<br>
+  Three tracks in one summit: SQAI-<strong>A</strong> (<strong>A</strong>cademic Conference), SQAI-<strong>B</strong> (Industry Expo), and SQAI-<strong>C</strong> (<strong>C</strong>apital Summit).<br>
+  SQAI-A at National Taiwan University; SQAI-B and SQAI-C in the Washington, DC area.
 title: "Summit on Quantum AI"
 header:
   img: "sqai-logo.png"
