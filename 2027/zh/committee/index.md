@@ -341,6 +341,26 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
 .join-cta { text-align: center; margin: .5rem 0 1.75rem; color: #94a3b8; }
 .join-cta a.btn { margin-left: .5rem; }
 .role-open { display: inline-block; margin-left: .5rem; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: .1rem .45rem; border-radius: 4px; background: rgba(94,234,212,.15); color: #5eead4; border: 1px solid rgba(94,234,212,.4); vertical-align: middle; }
+
+/* v2: fixed column counts so no item is left alone on a row */
+.join-benefits { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: 0 0 2rem; }
+.join-benefits span { justify-content: center; text-align: center; border-radius: 12px; padding: .6rem .75rem; }
+.join-open { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 1.5rem; }
+.join-open .join-card { flex: none; }
+@media (max-width: 1100px) {
+  .join-open { grid-template-columns: repeat(2, 1fr); }
+  .join-open .join-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 1100px) { .join-benefits { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .join-open, .join-benefits { grid-template-columns: 1fr; } }
+/* v2: make the roles guide obviously expandable */
+.roles-details > summary { justify-content: space-between; align-items: center; border-radius: 12px; transition: background .2s; }
+.roles-details > summary:hover { background: rgba(129,140,248,.1); }
+.roles-details > summary::before { content: none; }
+.roles-details > summary::after { content: "展開所有職位 ▾"; flex-shrink: 0; font-size: .85rem; font-weight: 600; color: #0f172a; background: #5eead4; padding: .4rem .9rem; border-radius: 999px; }
+.roles-details[open] > summary::after { content: "收合 ▴"; background: rgba(94,234,212,.15); color: #5eead4; border: 1px solid rgba(94,234,212,.4); }
+.roles-details[open] > summary { border-bottom: 1px solid rgba(129,140,248,.2); border-radius: 12px 12px 0 0; }
+.roles-title { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
 </style>
 
 # 委員會
@@ -554,10 +574,10 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <h2 class="contribute-header">加入我們的委員會</h2>
   <p class="join-lead">SQAI 由來自研究、產業及學生社群的志工共同打造。無論您的專長是技術審查、活動統籌、公關傳播還是策略規劃，SQAI 2027 團隊都有適合您的位置。</p>
   <div class="join-benefits">
-    <span><i class="bi bi-people"></i>與量子 AI 領域的頂尖研究人員及專業人士建立連結</span>
-    <span><i class="bi bi-compass"></i>引領新興領域的發展</span>
-    <span><i class="bi bi-mortarboard"></i>累積學術會議籌辦經驗</span>
-    <span><i class="bi bi-lightning-charge"></i>站在量子計算與 AI 融合的最前沿</span>
+    <span><i class="bi bi-people"></i>結識量子 AI 領域領袖</span>
+    <span><i class="bi bi-compass"></i>引領新興領域發展</span>
+    <span><i class="bi bi-mortarboard"></i>累積大會籌辦經驗</span>
+    <span><i class="bi bi-lightning-charge"></i>站上量子 AI 最前沿</span>
   </div>
 
   <h3 class="join-subhead">現正招募</h3>
@@ -571,7 +591,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <p class="join-cta">想擔任未列出的職位，或有任何疑問？ <a href="mailto:info@sqai.org" class="btn btn-outline-info btn-sm">來信 info@sqai.org</a></p>
 
   <details id="roles" class="roles-details">
-    <summary>所有委員會職位 <span class="roles-hint">各職位的職責說明</span></summary>
+    <summary><span class="roles-title">所有委員會職位 <span class="roles-hint">各職位的職責說明</span></span></summary>
     <div class="roles-body">
       <h3 class="roles-group">籌備委員會（OC）</h3>
       <p class="roles-intro"><strong>籌備委員會</strong>負責大會整體的規劃與執行，包括後勤協調、贊助管理、宣傳推廣、平台支援及現場活動統籌。</p>

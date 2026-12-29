@@ -397,6 +397,26 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
 .join-cta { text-align: center; margin: .5rem 0 1.75rem; color: #94a3b8; }
 .join-cta a.btn { margin-left: .5rem; }
 .role-open { display: inline-block; margin-left: .5rem; font-size: .68rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: .1rem .45rem; border-radius: 4px; background: rgba(94,234,212,.15); color: #5eead4; border: 1px solid rgba(94,234,212,.4); vertical-align: middle; }
+
+/* v2: fixed column counts so no item is left alone on a row */
+.join-benefits { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: 0 0 2rem; }
+.join-benefits span { justify-content: center; text-align: center; border-radius: 12px; padding: .6rem .75rem; }
+.join-open { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 1.5rem; }
+.join-open .join-card { flex: none; }
+@media (max-width: 1100px) {
+  .join-open { grid-template-columns: repeat(2, 1fr); }
+  .join-open .join-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 1100px) { .join-benefits { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .join-open, .join-benefits { grid-template-columns: 1fr; } }
+/* v2: make the roles guide obviously expandable */
+.roles-details > summary { justify-content: space-between; align-items: center; border-radius: 12px; transition: background .2s; }
+.roles-details > summary:hover { background: rgba(129,140,248,.1); }
+.roles-details > summary::before { content: none; }
+.roles-details > summary::after { content: "Show all roles ▾"; flex-shrink: 0; font-size: .85rem; font-weight: 600; color: #0f172a; background: #5eead4; padding: .4rem .9rem; border-radius: 999px; }
+.roles-details[open] > summary::after { content: "Hide roles ▴"; background: rgba(94,234,212,.15); color: #5eead4; border: 1px solid rgba(94,234,212,.4); }
+.roles-details[open] > summary { border-bottom: 1px solid rgba(129,140,248,.2); border-radius: 12px 12px 0 0; }
+.roles-title { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
 </style>
 
 # Committees
@@ -610,10 +630,10 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <h2 class="contribute-header">Join Our Committees</h2>
   <p class="join-lead">SQAI is built by volunteers from research, industry, and the student community. Whether your strengths are in technical reviews, event coordination, communications, or strategic planning, there's a place for you on the SQAI 2027 team.</p>
   <div class="join-benefits">
-    <span><i class="bi bi-people"></i>Connect with leading quantum AI researchers and professionals</span>
+    <span><i class="bi bi-people"></i>Connect with quantum AI leaders</span>
     <span><i class="bi bi-compass"></i>Shape an emerging field</span>
-    <span><i class="bi bi-mortarboard"></i>Gain conference organizing experience</span>
-    <span><i class="bi bi-lightning-charge"></i>Work at the frontier of quantum computing and AI</span>
+    <span><i class="bi bi-mortarboard"></i>Gain organizing experience</span>
+    <span><i class="bi bi-lightning-charge"></i>Work at the quantum AI frontier</span>
   </div>
 
   <h3 class="join-subhead">Open Now</h3>
@@ -627,7 +647,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
   <p class="join-cta">Interested in a role that isn't listed, or have questions? <a href="mailto:info@sqai.org" class="btn btn-outline-info btn-sm">Email info@sqai.org</a></p>
 
   <details id="roles" class="roles-details">
-    <summary>All Committee Roles <span class="roles-hint">What every position does</span></summary>
+    <summary><span class="roles-title">All Committee Roles <span class="roles-hint">What every position does</span></span></summary>
     <div class="roles-body">
       <h3 class="roles-group">Organizing Committee (OC)</h3>
       <p class="roles-intro">The <strong>Organizing Committee (OC)</strong> oversees the overall planning and execution of the conference, including logistics, sponsorships, publicity, platform support, and on-site coordination.</p>
