@@ -339,6 +339,11 @@ title: "Committees"
   .info-nav { gap: 16px; }
   .quick-nav-link { display: block; padding: 6px 8px; }
 }
+
+/* Whole card clickable: the name link stretches over the card */
+.member-card { position: relative; }
+.member-name a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.member-contact a { position: relative; z-index: 2; }
 </style>
 
 # Committees
