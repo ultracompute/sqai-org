@@ -56,6 +56,10 @@ conference:
       url: "https://ultracompute.com"
 
   meta:
+    link_preview:
+      img:
+        twitter: "og-card.png"
+        open_graph: "og-card.png"
     schema_org:
       disable: false
       event_status: "scheduled"
@@ -66,10 +70,3 @@ conference:
 
   pwa:
     enable: false
-
-# Link-preview image (og:image / twitter:card) for every page
-defaults:
-  - scope:
-      path: ""
-    values:
-      image: /assets/images/og-card.png
