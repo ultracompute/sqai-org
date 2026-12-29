@@ -425,7 +425,7 @@ title: "Committees"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
-        <div class="member-title">Sponsorship Chair</div>
+        <div class="member-title">Sponsorship Co-Chair</div>
         <div class="member-affiliation">QISCA President</div>
       </div>
     </div>
@@ -446,19 +446,19 @@ title: "Committees"
       </div>
     </div>
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/albert.jpg')"></div>
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
-        <div class="member-title">Startups Chair</div>
-        <div class="member-affiliation">Aipha AI Founder</div>
-      </div>
-    </div>
-    <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
         <div class="member-title">Panels Chair</div>
         <div class="member-affiliation">CuraQ Health CEO</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/albert.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
+        <div class="member-title">Startups Chair</div>
+        <div class="member-affiliation">Aipha AI Founder</div>
       </div>
     </div>
     <div class="member-card">
@@ -526,20 +526,20 @@ title: "Committees"
         <p>Oversees preparation, formatting, and dissemination of the conference proceedings and accepted papers.</p>
       </div>
       <div class="role-item">
-        <h4>Sponsorship Chair</h4>
-        <p>Develops strategies to secure financial support, creates sponsorship packages, and builds relationships with potential sponsors.</p>
+        <h4>Sponsorship Co-Chairs</h4>
+        <p>Develop strategies to secure financial support, create sponsorship packages, and build relationships with potential sponsors.</p>
       </div>
       <div class="role-item">
         <h4>Finance Chair</h4>
         <p>Oversees the conference budget, financial planning, and expense management.</p>
       </div>
       <div class="role-item">
-        <h4>Startups Chair</h4>
-        <p>Connects quantum and AI startups with the summit through showcases, pitches, and networking with investors and industry.</p>
-      </div>
-      <div class="role-item">
         <h4>Panels Chair</h4>
         <p>Curates and moderates panel discussions, bringing together speakers from research, industry, and policy.</p>
+      </div>
+      <div class="role-item">
+        <h4>Startups Chair</h4>
+        <p>Connects quantum and AI startups with the summit through showcases, pitches, and networking with investors and industry.</p>
       </div>
       <div class="role-item">
         <h4>Publicity Chair</h4>
@@ -710,6 +710,14 @@ title: "Committees"
     Delete any card you don't need, or copy one to add more.
   -->
   <div class="committee-members">
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">Austin Hua</a></h3>
+        <div class="member-title">SC Chair</div>
+        <div class="member-affiliation">SQAI Founder</div>
+      </div>
+    </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/shih-wei-liao.jpg')"></div>
       <div class="member-info">

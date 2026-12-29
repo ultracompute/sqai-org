@@ -369,7 +369,7 @@ title: "委員會"
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/wonjun.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/wonjun-baek/" target="_blank">Wonjun Baek</a></h3>
-        <div class="member-title">贊助主席</div>
+        <div class="member-title">贊助共同主席</div>
         <div class="member-affiliation">QISCA 會長</div>
       </div>
     </div>
@@ -390,19 +390,19 @@ title: "委員會"
       </div>
     </div>
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/albert.jpg')"></div>
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
-        <div class="member-title">新創主席</div>
-        <div class="member-affiliation">Aipha AI 創辦人</div>
-      </div>
-    </div>
-    <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/sha.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank">Sha Marefati</a></h3>
         <div class="member-title">座談主席</div>
         <div class="member-affiliation">CuraQ Health 執行長</div>
+      </div>
+    </div>
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/albert.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/albert-tsai-ntu/" target="_blank">Albert Anthony</a></h3>
+        <div class="member-title">新創主席</div>
+        <div class="member-affiliation">Aipha AI 創辦人</div>
       </div>
     </div>
     <div class="member-card">
@@ -470,7 +470,7 @@ title: "委員會"
         <p>監督大會論文集及錄取論文的準備、排版與發布事宜。</p>
       </div>
       <div class="role-item">
-        <h4>贊助主席</h4>
+        <h4>贊助共同主席</h4>
         <p>制定並執行爭取財務支持的策略，建立贊助套餐並維繫潛在贊助商關係。</p>
       </div>
       <div class="role-item">
@@ -478,12 +478,12 @@ title: "委員會"
         <p>監管大會預算、財務規劃及費用管理。</p>
       </div>
       <div class="role-item">
-        <h4>新創主席</h4>
-        <p>透過展示、提案及與投資人和業界的交流，連結量子與 AI 新創團隊。</p>
-      </div>
-      <div class="role-item">
         <h4>座談主席</h4>
         <p>策劃並主持座談會，匯集研究、產業與政策領域的講者。</p>
+      </div>
+      <div class="role-item">
+        <h4>新創主席</h4>
+        <p>透過展示、提案及與投資人和業界的交流，連結量子與 AI 新創團隊。</p>
       </div>
       <div class="role-item">
         <h4>宣傳主席</h4>
@@ -654,6 +654,14 @@ title: "委員會"
     Delete any card you don't need, or copy one to add more.
   -->
   <div class="committee-members">
+    <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/austin.png')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/austin-hua/" target="_blank">華士頓</a></h3>
+        <div class="member-title">指導委員會主席</div>
+        <div class="member-affiliation">SQAI 創辦人</div>
+      </div>
+    </div>
     <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/shih-wei-liao.jpg')"></div>
       <div class="member-info">
