@@ -522,7 +522,7 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
       </div>
     </div>
     <div class="member-card">
-      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/placeholder.svg')"></div>
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/rachel.png')"></div>
       <div class="member-info">
         <h3 class="member-name">Rachel Jones</h3>
         <div class="member-title">Publicity Chair</div>
