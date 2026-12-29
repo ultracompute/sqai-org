@@ -289,15 +289,21 @@ title: "委員會"
 .member-name a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .member-contact a { position: relative; z-index: 2; }
 
-/* TPC: compact text cards (no photos) for Area Chairs and TPC Members */
-.tpc-subheader { font-size: 1.15rem; border-left: 3px solid #818cf8; padding-left: .75rem; margin: 2.25rem 0 1rem; }
-.tpc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
-.tpc-grid .member-card { width: auto; margin-bottom: 0; text-align: left; }
-.tpc-grid .member-card:hover { transform: translateY(-3px); }
-.tpc-grid .member-info { padding: 14px 16px; }
-.tpc-grid .member-affiliation { margin-bottom: 0; }
-.tpc-grid .member-contact { margin-top: 6px; }
-.tpc-open .member-name { color: #94a3b8; font-weight: 600; }
+/* TPC: compact list panels (no photos) for Area Chairs and TPC Members */
+.tpc-subheader { font-size: 1.2rem; border-left: 3px solid #818cf8; padding-left: .75rem; margin: 2.5rem 0 1rem; }
+.tpc-panel { background: linear-gradient(160deg, rgba(30,27,75,.85) 0%, rgba(46,42,94,.85) 100%); border: 1px solid rgba(129,140,248,.25); border-radius: 12px; padding: .5rem 1rem; }
+.tpc-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); column-gap: 1.5rem; }
+.tpc-entry { position: relative; padding: .85rem .5rem; border-bottom: 1px solid rgba(129,140,248,.15); border-radius: 6px; transition: background .2s; }
+.tpc-entry:hover { background: rgba(129,140,248,.08); }
+.tpc-name { display: block; font-weight: 600; font-size: 1rem; color: #c7d2fe; text-decoration: none; }
+a.tpc-name::after { content: ""; position: absolute; inset: 0; }
+.tpc-entry:hover a.tpc-name { color: #e0e7ff; text-decoration: underline; }
+.tpc-area { display: block; font-weight: 600; font-size: .95rem; color: #a5b4fc; }
+.tpc-aff { display: block; font-size: .88rem; color: #94a3b8; margin-top: .15rem; }
+.tpc-open { font-style: italic; }
+.tpc-open a { font-style: normal; color: #5eead4; }
+.tpc-join { text-align: center; margin: 1rem 0 0; color: #94a3b8; font-size: .95rem; }
+.tpc-join a { color: #5eead4; font-weight: 600; }
 </style>
 
 # 委員會
@@ -552,85 +558,34 @@ title: "委員會"
   </div>
 
   <h3 class="tpc-subheader">領域主席</h3>
-  <div class="tpc-grid">
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">徵求中</h3>
-        <div class="member-title">領域主席：量子機器學習</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">徵求中</h3>
-        <div class="member-title">領域主席：量子 AI 硬體</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">徵求中</h3>
-        <div class="member-title">領域主席：量子資料科學</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">徵求中</h3>
-        <div class="member-title">領域主席：混合系統</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">徵求中</h3>
-        <div class="member-title">領域主席：應用領域</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">徵求中</h3>
-        <div class="member-title">領域主席：效能評測</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">徵求中</h3>
-        <div class="member-title">領域主席：倫理／社會／哲學</div>
-        <div class="member-affiliation">待定</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
+  <div class="tpc-panel">
+    <div class="tpc-list">
+      <div class="tpc-entry"><span class="tpc-area">量子機器學習</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">量子 AI 硬體</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">量子資料科學</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">混合系統</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">應用領域</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">效能評測</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">倫理／社會／哲學</span><span class="tpc-aff tpc-open">徵求中 · <a href="mailto:info@sqai.org">申請</a></span></div>
     </div>
   </div>
 
   <h3 class="tpc-subheader">技術委員</h3>
   <!--
-    TPC MEMBERS: one card per confirmed reviewer, sorted by last name. No photos.
-    Copy a card, change the LinkedIn link, name and affiliation. Keep the "open" card last.
+    TPC MEMBERS (reviewers): one line per confirmed member, sorted by last name. No photos.
+    <div class="tpc-entry"><a class="tpc-name" href="LINKEDIN_URL" target="_blank" rel="noopener">Full Name</a><span class="tpc-aff">Affiliation</span></div>
   -->
-  <div class="tpc-grid">
-    <div class="member-card">
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank">Manish Aggarwal</a></h3>
-        <div class="member-affiliation">AspenTech 資深工程師</div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">有興趣擔任審稿人？</h3>
-        <div class="member-affiliation">歡迎學術界與產業界人士加入審稿行列。</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">立即申請</a></div>
-      </div>
+  <div class="tpc-panel">
+    <div class="tpc-list">
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank" rel="noopener">Manish Aggarwal</a><span class="tpc-aff">AspenTech 資深工程師</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/wonjun-baek/" target="_blank" rel="noopener">Wonjun Baek</a><span class="tpc-aff">QISCA 會長</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/austin-hua/" target="_blank" rel="noopener">華士頓</a><span class="tpc-aff">SQAI 創辦人</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank" rel="noopener">Sha Marefati</a><span class="tpc-aff">CuraQ Health 執行長</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/jerwinprabu/" target="_blank" rel="noopener">Jerwin Prabu A</a><span class="tpc-aff">Addverb Technologies（印度）</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/bikramjit-saha-44b3251a0/" target="_blank" rel="noopener">Bikramjit Saha</a><span class="tpc-aff">DSU Bangalore 助理教授</span></div>
     </div>
   </div>
+  <p class="tpc-join">有興趣擔任 SQAI-A 2027 審稿人？歡迎學術界與產業界人士加入。<a href="mailto:info@sqai.org?subject=SQAI-A%202027%20TPC%20Reviewer">申請加入技術委員會</a></p>
 
   <div class="committee-role-card" style="margin-top: 2rem;">
     <div class="role-descriptions">

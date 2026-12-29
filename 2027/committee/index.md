@@ -345,15 +345,21 @@ title: "Committees"
 .member-name a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .member-contact a { position: relative; z-index: 2; }
 
-/* TPC: compact text cards (no photos) for Area Chairs and TPC Members */
-.tpc-subheader { font-size: 1.15rem; border-left: 3px solid #818cf8; padding-left: .75rem; margin: 2.25rem 0 1rem; }
-.tpc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
-.tpc-grid .member-card { width: auto; margin-bottom: 0; text-align: left; }
-.tpc-grid .member-card:hover { transform: translateY(-3px); }
-.tpc-grid .member-info { padding: 14px 16px; }
-.tpc-grid .member-affiliation { margin-bottom: 0; }
-.tpc-grid .member-contact { margin-top: 6px; }
-.tpc-open .member-name { color: #94a3b8; font-weight: 600; }
+/* TPC: compact list panels (no photos) for Area Chairs and TPC Members */
+.tpc-subheader { font-size: 1.2rem; border-left: 3px solid #818cf8; padding-left: .75rem; margin: 2.5rem 0 1rem; }
+.tpc-panel { background: linear-gradient(160deg, rgba(30,27,75,.85) 0%, rgba(46,42,94,.85) 100%); border: 1px solid rgba(129,140,248,.25); border-radius: 12px; padding: .5rem 1rem; }
+.tpc-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); column-gap: 1.5rem; }
+.tpc-entry { position: relative; padding: .85rem .5rem; border-bottom: 1px solid rgba(129,140,248,.15); border-radius: 6px; transition: background .2s; }
+.tpc-entry:hover { background: rgba(129,140,248,.08); }
+.tpc-name { display: block; font-weight: 600; font-size: 1rem; color: #c7d2fe; text-decoration: none; }
+a.tpc-name::after { content: ""; position: absolute; inset: 0; }
+.tpc-entry:hover a.tpc-name { color: #e0e7ff; text-decoration: underline; }
+.tpc-area { display: block; font-weight: 600; font-size: .95rem; color: #a5b4fc; }
+.tpc-aff { display: block; font-size: .88rem; color: #94a3b8; margin-top: .15rem; }
+.tpc-open { font-style: italic; }
+.tpc-open a { font-style: normal; color: #5eead4; }
+.tpc-join { text-align: center; margin: 1rem 0 0; color: #94a3b8; font-size: .95rem; }
+.tpc-join a { color: #5eead4; font-weight: 600; }
 </style>
 
 # Committees
@@ -608,85 +614,34 @@ title: "Committees"
   </div>
 
   <h3 class="tpc-subheader">Area Chairs</h3>
-  <div class="tpc-grid">
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Open position</h3>
-        <div class="member-title">Area Chair: QML</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Open position</h3>
-        <div class="member-title">Area Chair: QAI Hardware</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Open position</h3>
-        <div class="member-title">Area Chair: Quantum Data Science</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Open position</h3>
-        <div class="member-title">Area Chair: Hybrid Systems</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Open position</h3>
-        <div class="member-title">Area Chair: Applications</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Open position</h3>
-        <div class="member-title">Area Chair: Benchmarking/Performance</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Open position</h3>
-        <div class="member-title">Area Chair: Ethics/Society/Philosophy</div>
-        <div class="member-affiliation">To be determined</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
+  <div class="tpc-panel">
+    <div class="tpc-list">
+      <div class="tpc-entry"><span class="tpc-area">Quantum Machine Learning</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">Quantum AI Hardware</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">Quantum Data Science</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">Hybrid Classical–Quantum Systems</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">Applications</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">Benchmarking &amp; Performance</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
+      <div class="tpc-entry"><span class="tpc-area">Ethics, Society &amp; Philosophy</span><span class="tpc-aff tpc-open">Open position · <a href="mailto:info@sqai.org">Apply</a></span></div>
     </div>
   </div>
 
   <h3 class="tpc-subheader">TPC Members</h3>
   <!--
-    TPC MEMBERS: one card per confirmed reviewer, sorted by last name. No photos.
-    Copy a card, change the LinkedIn link, name and affiliation. Keep the "open" card last.
+    TPC MEMBERS (reviewers): one line per confirmed member, sorted by last name. No photos.
+    <div class="tpc-entry"><a class="tpc-name" href="LINKEDIN_URL" target="_blank" rel="noopener">Full Name</a><span class="tpc-aff">Affiliation</span></div>
   -->
-  <div class="tpc-grid">
-    <div class="member-card">
-      <div class="member-info">
-        <h3 class="member-name"><a href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank">Manish Aggarwal</a></h3>
-        <div class="member-affiliation">AspenTech Senior Engineer</div>
-      </div>
-    </div>
-    <div class="member-card tpc-open">
-      <div class="member-info">
-        <h3 class="member-name">Interested in reviewing?</h3>
-        <div class="member-affiliation">We welcome reviewers from academia and industry.</div>
-        <div class="member-contact"><a href="mailto:info@sqai.org">Apply now</a></div>
-      </div>
+  <div class="tpc-panel">
+    <div class="tpc-list">
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/aggarwalmani1985/" target="_blank" rel="noopener">Manish Aggarwal</a><span class="tpc-aff">AspenTech Senior Engineer</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/wonjun-baek/" target="_blank" rel="noopener">Wonjun Baek</a><span class="tpc-aff">QISCA President</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/austin-hua/" target="_blank" rel="noopener">Austin Hua</a><span class="tpc-aff">SQAI Founder</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/sha-marefati-pharm-d-21101a2b5/" target="_blank" rel="noopener">Sha Marefati</a><span class="tpc-aff">CuraQ Health CEO</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/jerwinprabu/" target="_blank" rel="noopener">Jerwin Prabu A</a><span class="tpc-aff">Addverb Technologies, India</span></div>
+      <div class="tpc-entry"><a class="tpc-name" href="https://www.linkedin.com/in/bikramjit-saha-44b3251a0/" target="_blank" rel="noopener">Bikramjit Saha</a><span class="tpc-aff">DSU Bangalore Assistant Professor</span></div>
     </div>
   </div>
+  <p class="tpc-join">Interested in reviewing for SQAI-A 2027? We welcome reviewers from academia and industry. <a href="mailto:info@sqai.org?subject=SQAI-A%202027%20TPC%20Reviewer">Apply to join the TPC</a></p>
 
   <div class="committee-role-card" style="margin-top: 2rem;">
     <div class="role-descriptions">
