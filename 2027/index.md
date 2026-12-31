@@ -6,8 +6,8 @@ hero_description: >-
   SQAI-A at National Taiwan University; SQAI-B and SQAI-C in the Washington, DC area.
 title: "Summit on Quantum AI"
 header:
-  img: "sqai-logo.png"
-  img_dark: "sqai-logo.png"
+  img: "sqai-logo-2027.png"
+  img_dark: "sqai-logo-2027.png"
 links:
   - name: Program
     relative_url: /program/

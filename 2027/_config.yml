@@ -58,8 +58,8 @@ conference:
   meta:
     link_preview:
       img:
-        twitter: "og-card.png"
-        open_graph: "og-card.png"
+        twitter: "og-card-v2.png"
+        open_graph: "og-card-v2.png"
     schema_org:
       disable: false
       event_status: "scheduled"
