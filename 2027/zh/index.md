@@ -33,6 +33,7 @@ links:
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>日期</strong></td><td style="padding: 0.3rem 0;">2027 年 7 月 20 日（台北）及 7 月 27 日（華盛頓特區地區）— 暫定</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>地點</strong></td><td style="padding: 0.3rem 0;">台北國立臺灣大學（SQAI-A）及華盛頓特區地區（SQAI-B、SQAI-C）</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>形式</strong></td><td style="padding: 0.3rem 0;">現場舉辦並提供線上直播</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>論文徵稿</strong></td><td style="padding: 0.3rem 0;">SQAI-A 早鳥徵稿開放中 — 投稿系統預計 2027 年 1 月中旬開放。<a href="https://docs.google.com/forms/d/e/1FAIpQLSdzqk7rmo51reluwLChJr2SOiN2TmD4VFuYzWRfSL9zcoHTKA/viewform" target="_blank" rel="noopener">填寫投稿意向表</a> · <a href="{{ site.baseurl }}/zh/cfp/">詳情</a></td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>聯絡方式</strong></td><td style="padding: 0.3rem 0;"><a href="mailto:info@sqai.org">info@sqai.org</a></td></tr>
 </table>
 

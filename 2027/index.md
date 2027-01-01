@@ -35,6 +35,7 @@ The **International Summit on Quantum and Artificial Intelligence (SQAI)** 2027 
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Dates</strong></td><td style="padding: 0.3rem 0;">July 20, 2027 (Taipei) &amp; July 27, 2027 (Washington, DC area) — tentative</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Location</strong></td><td style="padding: 0.3rem 0;">National Taiwan University, Taipei (SQAI-A) &amp; Washington, DC area (SQAI-B, SQAI-C)</td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Format</strong></td><td style="padding: 0.3rem 0;">In-person with livestreamed sessions</td></tr>
+  <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Call for Papers</strong></td><td style="padding: 0.3rem 0;">Early CFP open for SQAI-A — submission portal expected mid-January 2027. <a href="https://docs.google.com/forms/d/e/1FAIpQLSdzqk7rmo51reluwLChJr2SOiN2TmD4VFuYzWRfSL9zcoHTKA/viewform" target="_blank" rel="noopener">Register your interest</a> · <a href="{{ site.baseurl }}/cfp/">Details</a></td></tr>
   <tr><td style="padding: 0.3rem 2rem 0.3rem 0; color:#94a3b8; white-space:nowrap;"><strong>Contact</strong></td><td style="padding: 0.3rem 0;"><a href="mailto:info@sqai.org">info@sqai.org</a></td></tr>
 </table>
 
