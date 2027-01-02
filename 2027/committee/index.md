@@ -628,6 +628,14 @@ a.tpc-name::after { content: ""; position: absolute; inset: 0; }
       </div>
     </div>
     <div class="member-card">
+      <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/alexander-frankish.jpg')"></div>
+      <div class="member-info">
+        <h3 class="member-name"><a href="https://www.linkedin.com/in/alexander-frankish/" target="_blank">Alexander Frankish</a></h3>
+        <div class="member-title">SC Member</div>
+        <div class="member-affiliation">A Pro Marketing Founder</div>
+      </div>
+    </div>
+    <div class="member-card">
       <div class="member-photo" style="background-image: url('{{ site.baseurl }}/assets/images/members/shih-wei-liao.jpg')"></div>
       <div class="member-info">
         <h3 class="member-name"><a href="https://www.linkedin.com/in/shih-wei-liao-282b2a/" target="_blank">Shih-Wei Liao</a></h3>
