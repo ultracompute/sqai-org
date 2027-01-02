@@ -24,7 +24,7 @@ conference:
       - name: Program
         name_zh: 議程
         relative_url: /program/
-      - name: CFP
+      - name: Call for Papers
         name_zh: 論文徵稿
         relative_url: /cfp/
       - name: Committee

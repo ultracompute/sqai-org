@@ -29,3 +29,11 @@
   color: #fff !important;
   font-weight: 600;
 }
+
+/* Keep menu labels on one line; tighten the menu at tablet widths */
+.navbar .nav-link { white-space: nowrap; }
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .navbar .navbar-brand { font-size: 1.15rem; }
+  .navbar .nav-link { font-size: 1rem; padding-left: .4rem !important; padding-right: .4rem !important; }
+}
